@@ -106,7 +106,7 @@ ok_theme <- function(base_size = 11, legend_position = "bottom") {
 #' @return A \code{ggplot2} object.
 #'
 #' @examples
-#' \dontrun{
+#' \donttest{
 #' baseline <- ok_load(
 #'   inflow_m3yr   = 45e6,
 #'   tp_inflow_ugl = 120,
@@ -118,7 +118,7 @@ ok_theme <- function(base_size = 11, legend_position = "bottom") {
 #' ok_plot_response(baseline, response = "tsi",
 #'                  target_class = "mesotrophic",
 #'                  current_tp   = 120,
-#'                  lake_name    = "Arcadia Lake")
+#'                  lake_name    = "Example Cross Timbers Reservoir")
 #' }
 #'
 #' @seealso \code{\link{ok_scenario}}, \code{\link{ok_plot_scenario}}
@@ -312,14 +312,14 @@ ok_plot_response <- function(baseline,
 #' @return A \code{ggplot2} object.
 #'
 #' @examples
-#' \dontrun{
+#' \donttest{
 #' baseline <- ok_load(inflow_m3yr = 45e6, tp_inflow_ugl = 120,
 #'                      coefficients = "oklahoma",
 #'                      ecoregion    = "Cross Timbers") |>
 #'   ok_hydraulics(surface_area_ha = 890, mean_depth_m = 4.2)
 #'
 #' sweep <- ok_scenario_sweep(baseline, target_class = "mesotrophic")
-#' ok_plot_scenario(sweep, lake_name = "Arcadia Lake")
+#' ok_plot_scenario(sweep, lake_name = "Example Cross Timbers Reservoir")
 #' }
 #'
 #' @seealso \code{\link{ok_scenario}}, \code{\link{ok_scenario_sweep}}
@@ -460,7 +460,7 @@ ok_plot_scenario <- function(scenario_result,
 #' @return A \code{ggplot2} object.
 #'
 #' @examples
-#' \dontrun{
+#' \donttest{
 #' segs <- list(
 #'   list(label = "Riverine",     surface_area_ha = 280, mean_depth_m = 3.1),
 #'   list(label = "Transitional", surface_area_ha = 410, mean_depth_m = 4.5),
@@ -578,7 +578,7 @@ ok_plot_segments <- function(segment_data,
 #' @return A \code{ggplot2} object.
 #'
 #' @examples
-#' \dontrun{
+#' \donttest{
 #' # From a single pipeline result
 #' result <- ok_load(inflow_m3yr = 45e6, tp_inflow_ugl = 120,
 #'                    coefficients = "oklahoma",
@@ -587,7 +587,7 @@ ok_plot_segments <- function(segment_data,
 #'   ok_retention() |>
 #'   ok_inlake()    |>
 #'   ok_tsi()
-#' ok_plot_tsi(result, lake_name = "Arcadia Lake")
+#' ok_plot_tsi(result, lake_name = "Example Cross Timbers Reservoir")
 #'
 #' # From observed AWQMS data
 #' obs_tsi <- all_lakes |>

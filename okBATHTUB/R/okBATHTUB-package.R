@@ -152,8 +152,18 @@ assert_okBATHTUB <- function(x, required_step = NULL) {
 
 #' Print method for okBATHTUB objects
 #'
+#' Prints a compact summary of an `okBATHTUB` pipeline result to the
+#' console, including the pipeline step, segment label (if any), the
+#' coefficient set in use, and a list of single-value numeric or
+#' character fields stored in the result.
+#'
 #' @param x An `okBATHTUB` object.
 #' @param ... Ignored.
+#'
+#' @return The `okBATHTUB` object `x`, returned invisibly. Called
+#'   primarily for the side effect of printing a formatted summary to
+#'   the console via [cat()].
+#'
 #' @export
 print.okBATHTUB <- function(x, ...) {
   cat("-- okBATHTUB Result --\n")
@@ -188,6 +198,14 @@ print.okBATHTUB <- function(x, ...) {
 #'
 #' @param object An `okBATHTUB` object.
 #' @param ... Ignored.
+#'
+#' @return The `okBATHTUB` object `object`, returned invisibly. Called
+#'   primarily for the side effect of printing a multi-line formatted
+#'   water quality summary to the console. The summary block includes
+#'   segment metadata, hydraulic and load fields, in-lake water quality
+#'   predictions, and Carlson Trophic State Indices, depending on which
+#'   pipeline steps have been completed on the input object.
+#'
 #' @export
 summary.okBATHTUB <- function(object, ...) {
   d <- object$data

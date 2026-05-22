@@ -1,3 +1,39 @@
+# okBATHTUB 0.1.8
+
+Addresses the four items from CRAN's first review of v0.1.7.
+
+* **References in `DESCRIPTION` now have linked DOIs/URLs** per CRAN
+  formatting conventions: Walker (1985) `<https://erdc-library.erdc.dren.mil/items/...>`,
+  Walker (1996) `<https://hdl.handle.net/11681/4353>`, and
+  Carlson (1977) `<doi:10.4319/lo.1977.22.2.0361>`. Vollenweider (1976)
+  and Larsen and Mercier (1976) are cited by name only; both are
+  pre-DOI-era journal references for which a DOI is either not
+  established or not verifiable.
+
+* **Expanded acronyms in `DESCRIPTION`:** *SWAT* now explicitly given
+  as "Soil and Water Assessment Tool" and *HAWQS* as "U.S. EPA
+  Hydrologic and Water Quality System." Each is also linked to its
+  current canonical project URL.
+
+* **Added `\value{}` to `print.okBATHTUB.Rd` and `summary.okBATHTUB.Rd`**
+  per CRAN's request. Both methods document that they return the
+  input object invisibly and are called primarily for their printing
+  side effects.
+
+* **Replaced `\dontrun{}` with `\donttest{}` in plot.R examples.**
+  All four affected blocks (`ok_plot_response()`, `ok_plot_scenario()`,
+  `ok_plot_segments()`, `ok_plot_tsi()`) used `\dontrun{}` because the
+  examples require `ggplot2` from `Suggests`. `\donttest{}` is the
+  correct wrapper for this case: the examples are skipped during
+  `R CMD check --as-cran` automated runs but remain runnable by users
+  who call `example()` interactively with `ggplot2` installed.
+
+* **Generalized "Arcadia Lake" example labels** in `plot.R` examples
+  to "Example Cross Timbers Reservoir" to avoid mismatch with the
+  bundled `ok_reservoirs` morphometry for Arcadia (716 ha / 4.6 m vs
+  the 890 ha / 4.2 m used as the canonical Walker Model 1 reference
+  case throughout).
+
 # okBATHTUB 0.1.7
 
 * Corrected GitHub URLs in `DESCRIPTION`. The repository is at
