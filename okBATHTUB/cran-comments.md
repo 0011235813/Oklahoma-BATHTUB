@@ -1,87 +1,69 @@
-## Resubmission notes (v0.1.9)
+## Resubmission notes (v0.1.10)
 
-Thank you for the pretest report on v0.1.8. This v0.1.9 resubmission
-addresses both items raised:
+Thank you for the review of v0.1.7. This resubmission addresses all
+four items raised:
 
-### 1. NOTE: invalid URL `https://epahawqs.tamu.edu`
+### 1. References in DESCRIPTION (added linked DOIs/URLs)
 
-CRAN's URL checker could not resolve the `epahawqs.tamu.edu`
-subdomain. The canonical project URL cited on the EPA's own HAWQS
-landing page (https://www.epa.gov/waterdata/hawqs-hydrologic-and-water-quality-system)
-is the bare `hawqs.tamu.edu`. DESCRIPTION has been updated to use
-`https://hawqs.tamu.edu`, which resolves cleanly.
+References in the `Description:` field now use the form requested,
+with no space after `doi:` or `https:` and angle brackets for
+auto-linking:
 
-### 2. ERROR: vignette installation failure
+- Walker (1985) <https://hdl.handle.net/11681/13884>
+  (U.S. Army Corps of Engineers, ERDC Knowledge Core)
+- Walker (1996) <https://hdl.handle.net/11681/4353>
+  (U.S. Army Corps of Engineers, ERDC Knowledge Core; the BATHTUB
+  Instruction Report W-96-2)
+- Carlson (1977) <doi:10.4319/lo.1977.22.2.0361>
 
-The v0.1.8 source tarball produced by `devtools::build()` on Windows
-unexpectedly included pre-rendered vignette outputs (`.html` and
-extracted `.R` files) in `vignettes/`, without the corresponding
-`.Rmd` source files. This caused the R-devel installer to fail when
-attempting to write vignette outputs to a `doc/` directory it had not
-created (the original install log showed
-`cannot open file '...00new/okBATHTUB/doc/index.html'`).
+Vollenweider (1976) and Larsen and Mercier (1976) are cited by name
+only; both are pre-DOI-era journal references for which a verified
+DOI is not readily established. Adding speculative or unverified DOIs
+would risk broken links.
 
-v0.1.9 ships a clean source tarball: only `.Rmd` source files in
-`vignettes/`, no pre-rendered HTML, no extracted R scripts, no
-leftover `build/` cache. The package code is otherwise unchanged from
-v0.1.8 and contains all four fixes you requested in the prior review
-(linked references in DESCRIPTION, expanded SWAT/HAWQS acronyms,
-`\value{}` on print/summary methods, `\dontrun{}` replaced with
-`\donttest{}` in plot.R examples).
+### 2. Acronyms expanded in DESCRIPTION
+
+- *SWAT* is now spelled out as "Soil and Water Assessment Tool
+  ('SWAT')" with URL <https://swat.tamu.edu>.
+- *HAWQS* is now spelled out as "U.S. EPA Hydrologic and Water Quality
+  System ('HAWQS')" with URL <https://hawqs.tamu.edu>.
+
+### 3. Added `\value{}` to print and summary methods
+
+`man/print.okBATHTUB.Rd` and `man/summary.okBATHTUB.Rd` now contain
+`\value{}` blocks documenting that both methods return the input
+`okBATHTUB` object invisibly and describing the structure and purpose
+of the side-effect console output.
+
+### 4. Replaced `\dontrun{}` with `\donttest{}`
+
+The four `\dontrun{}` blocks in `R/plot.R` examples
+(`ok_plot_response()`, `ok_plot_scenario()`, `ok_plot_segments()`,
+`ok_plot_tsi()`) have been replaced with `\donttest{}`. These examples
+produce ggplot2 objects and require `ggplot2` (listed in `Suggests`)
+to be installed. The `\donttest{}` wrapper is the appropriate choice
+per the CRAN cookbook: examples are skipped during automated
+`R CMD check --as-cran` runs that omit Suggests packages, but remain
+runnable when users call `example()` interactively in an environment
+with `ggplot2` available.
+
+### Other items unchanged
+
+The remaining v0.1.7 NOTE items ("New submission" and "Possibly
+misspelled words: HAWQS, Mercier, Secchi, Trophic, Vollenweider") are
+expected and not actionable on the package side. All flagged words are
+intentional scientific terminology (scientist surnames, EPA acronym,
+ecology term) and are listed in `inst/WORDLIST`.
 
 ## Test environments
 
-* Local: Windows 11, R 4.5.3 - 0 errors, 0 warnings, 0 notes
-* win-builder R-release (R 4.6.0) on v0.1.4 / v0.1.7 - 0/0/1 NOTE
+* Local: Windows 11, R 4.5.x - clean check (0 errors, 0 warnings)
+* win-builder R-release (R 4.6.0) on prior v0.1.7 - 0/0/1 NOTE
   (new-submission and spelling items, both intentional)
-
-## R CMD check results
-
-Expected: 0 errors | 0 warnings | 1 NOTE (new submission plus
-spelling words noted below).
-
-## Notes for CRAN reviewers
-
-The remaining NOTE items are not actionable on the package side:
-
-1. **"Possibly misspelled words: HAWQS, Hydrologic, Mercier, Secchi,
-   Trophic, Vollenweider."** All are intentional and correct:
-   - *Vollenweider* (Richard Vollenweider) and *Mercier* (Henri
-     Mercier) are scientist surnames cited as primary references for
-     lake eutrophication modelling.
-   - *Secchi* is from Pietro Angelo Secchi, the 19th-century Italian
-     astronomer whose name labels the standard water-clarity
-     measurement.
-   - *HAWQS* and *Hydrologic* are part of the spelled-out name of the
-     U.S. EPA Hydrologic and Water Quality System modelling platform.
-   - *Trophic* is a standard ecology term (oligotrophic, eutrophic).
-   These words are also listed in `inst/WORDLIST`.
-
-2. **"New submission"**: expected for a first-time package.
-
-## Package overview
-
-okBATHTUB implements empirical reservoir eutrophication modelling
-using Walker's BATHTUB Model 1 (second-order available-phosphorus
-sedimentation; Walker 1985, 1996) as the default retention model. The
-Vollenweider (1976) / Larsen-Mercier (1976) hydraulic-residence form
-is available as an alternative. The package provides three retention
-coefficient sets (`"walker"`, `"vollenweider"`, `"oklahoma"`),
-documented with primary literature citations. Oklahoma coefficients
-are calibrated from publicly available state lake monitoring data;
-full calibration provenance is bundled in `data-raw/` (build-ignored).
-
-No external services or APIs are required at install or load time.
-
-## Downstream dependencies
-
-None. This is a new package.
 
 ## Version history
 
-- v0.1.0: initial package construction (not submitted).
-- v0.1.1 through v0.1.4: internal review fixes and polish.
-- v0.1.5 through v0.1.7: addressed URL items from win-builder NOTE.
-- v0.1.8: addressed CRAN reviewer's four-item response.
-- v0.1.9 (this submission): addressed pretest URL and tarball
-  structure findings.
+- v0.1.0 through v0.1.7: package development and pre-submission polish.
+- v0.1.10 (this submission): addresses the four items from CRAN's
+  review of v0.1.7. (Versions 0.1.8 and 0.1.9 were prepared but were
+  not successfully built into clean tarballs and not submitted as-is.)

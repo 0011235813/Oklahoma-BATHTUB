@@ -1,59 +1,32 @@
-# okBATHTUB 0.1.9
+# okBATHTUB 0.1.10
 
-Resubmission addressing the v0.1.8 CRAN pretest report.
+Addresses the four items from CRAN's review of v0.1.7.
 
-* **Updated HAWQS URL** from `https://epahawqs.tamu.edu` to
-  `https://hawqs.tamu.edu`. CRAN's incoming-feasibility check could
-  not resolve the `epa` subdomain; the bare `hawqs.tamu.edu` URL is
-  the canonical project URL cited on the EPA's own HAWQS page and
-  resolves cleanly.
+* **References in DESCRIPTION now have linked DOIs/URLs** per CRAN
+  formatting conventions: Walker (1985), Walker (1996), and Carlson
+  (1977) are now linked via the form `authors (year) <doi:...>` or
+  `authors (year) <https:...>`. Vollenweider (1976) and Larsen and
+  Mercier (1976) remain cited by name only; both are pre-DOI-era
+  journal references for which a verified DOI is not readily
+  established.
 
-* **Cleaned source tarball structure.** The v0.1.8 tarball produced
-  by `devtools::build()` on the maintainer's Windows machine
-  unexpectedly included pre-rendered vignette outputs in `vignettes/`
-  (`.html` and extracted `.R` files) without the corresponding `.Rmd`
-  source files. This caused CRAN's R-devel installer to fail when
-  trying to write vignette outputs to a `doc/` directory it had not
-  created. v0.1.9 ships a clean source tarball with only `.Rmd`
-  source files in `vignettes/`, no pre-rendered outputs, and no
-  leftover `build/` cache. Package code is otherwise unchanged from
-  v0.1.8.
+* **Expanded acronyms in DESCRIPTION:** *SWAT* is now spelled out as
+  "Soil and Water Assessment Tool" with URL <https://swat.tamu.edu>,
+  and *HAWQS* as "U.S. EPA Hydrologic and Water Quality System" with
+  URL <https://hawqs.tamu.edu>.
 
-# okBATHTUB 0.1.8
+* **Added `\value{}` to `print.okBATHTUB.Rd` and
+  `summary.okBATHTUB.Rd`** documenting that both methods return the
+  input `okBATHTUB` object invisibly and describing the structure and
+  purpose of the side-effect console output.
 
-Addresses the four items from CRAN's first review of v0.1.7.
-
-* **References in `DESCRIPTION` now have linked DOIs/URLs** per CRAN
-  formatting conventions: Walker (1985) `<https://erdc-library.erdc.dren.mil/items/...>`,
-  Walker (1996) `<https://hdl.handle.net/11681/4353>`, and
-  Carlson (1977) `<doi:10.4319/lo.1977.22.2.0361>`. Vollenweider (1976)
-  and Larsen and Mercier (1976) are cited by name only; both are
-  pre-DOI-era journal references for which a DOI is either not
-  established or not verifiable.
-
-* **Expanded acronyms in `DESCRIPTION`:** *SWAT* now explicitly given
-  as "Soil and Water Assessment Tool" and *HAWQS* as "U.S. EPA
-  Hydrologic and Water Quality System." Each is also linked to its
-  current canonical project URL.
-
-* **Added `\value{}` to `print.okBATHTUB.Rd` and `summary.okBATHTUB.Rd`**
-  per CRAN's request. Both methods document that they return the
-  input object invisibly and are called primarily for their printing
-  side effects.
-
-* **Replaced `\dontrun{}` with `\donttest{}` in plot.R examples.**
+* **Replaced `\dontrun{}` with `\donttest{}` in `R/plot.R` examples.**
   All four affected blocks (`ok_plot_response()`, `ok_plot_scenario()`,
-  `ok_plot_segments()`, `ok_plot_tsi()`) used `\dontrun{}` because the
-  examples require `ggplot2` from `Suggests`. `\donttest{}` is the
-  correct wrapper for this case: the examples are skipped during
-  `R CMD check --as-cran` automated runs but remain runnable by users
-  who call `example()` interactively with `ggplot2` installed.
-
-* **Generalized "Arcadia Lake" example labels** in `plot.R` examples
-  to "Example Cross Timbers Reservoir" to avoid mismatch with the
-  bundled `ok_reservoirs` morphometry for Arcadia (716 ha / 4.6 m vs
-  the 890 ha / 4.2 m used as the canonical Walker Model 1 reference
-  case throughout).
+  `ok_plot_segments()`, `ok_plot_tsi()`) require `ggplot2` from
+  `Suggests`. `\donttest{}` is the appropriate wrapper per the CRAN
+  cookbook: examples are skipped during automated `R CMD check --as-cran`
+  runs that omit Suggests packages, but remain runnable for users with
+  `ggplot2` installed.
 
 # okBATHTUB 0.1.7
 

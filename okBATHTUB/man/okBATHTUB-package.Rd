@@ -87,10 +87,5 @@ Useful links:
 \author{
 \strong{Maintainer}: Jordon Henderson \email{jordon.henderson@owrb.ok.gov} [copyright holder]
 
-Authors:
-\itemize{
-  \item Jordon Henderson \email{jordon.henderson@owrb.ok.gov} [copyright holder]
-}
-
 }
 \keyword{internal}

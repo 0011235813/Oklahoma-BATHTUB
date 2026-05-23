@@ -118,7 +118,7 @@ ok_theme <- function(base_size = 11, legend_position = "bottom") {
 #' ok_plot_response(baseline, response = "tsi",
 #'                  target_class = "mesotrophic",
 #'                  current_tp   = 120,
-#'                  lake_name    = "Example Cross Timbers Reservoir")
+#'                  lake_name    = "Arcadia Lake")
 #' }
 #'
 #' @seealso \code{\link{ok_scenario}}, \code{\link{ok_plot_scenario}}
@@ -319,7 +319,7 @@ ok_plot_response <- function(baseline,
 #'   ok_hydraulics(surface_area_ha = 890, mean_depth_m = 4.2)
 #'
 #' sweep <- ok_scenario_sweep(baseline, target_class = "mesotrophic")
-#' ok_plot_scenario(sweep, lake_name = "Example Cross Timbers Reservoir")
+#' ok_plot_scenario(sweep, lake_name = "Arcadia Lake")
 #' }
 #'
 #' @seealso \code{\link{ok_scenario}}, \code{\link{ok_scenario_sweep}}
@@ -587,7 +587,7 @@ ok_plot_segments <- function(segment_data,
 #'   ok_retention() |>
 #'   ok_inlake()    |>
 #'   ok_tsi()
-#' ok_plot_tsi(result, lake_name = "Example Cross Timbers Reservoir")
+#' ok_plot_tsi(result, lake_name = "Arcadia Lake")
 #'
 #' # From observed AWQMS data
 #' obs_tsi <- all_lakes |>

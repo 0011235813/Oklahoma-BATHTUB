@@ -41,7 +41,7 @@ baseline <- ok_load(inflow_m3yr = 45e6, tp_inflow_ugl = 120,
   ok_hydraulics(surface_area_ha = 890, mean_depth_m = 4.2)
 
 sweep <- ok_scenario_sweep(baseline, target_class = "mesotrophic")
-ok_plot_scenario(sweep, lake_name = "Example Cross Timbers Reservoir")
+ok_plot_scenario(sweep, lake_name = "Arcadia Lake")
 }
 
 }

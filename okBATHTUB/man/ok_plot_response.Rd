@@ -72,7 +72,7 @@ ok_hydraulics(surface_area_ha = 890, mean_depth_m = 4.2)
 ok_plot_response(baseline, response = "tsi",
                  target_class = "mesotrophic",
                  current_tp   = 120,
-                 lake_name    = "Example Cross Timbers Reservoir")
+                 lake_name    = "Arcadia Lake")
 }
 
 }

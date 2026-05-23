@@ -46,7 +46,7 @@ result <- ok_load(inflow_m3yr = 45e6, tp_inflow_ugl = 120,
   ok_retention() |>
   ok_inlake()    |>
   ok_tsi()
-ok_plot_tsi(result, lake_name = "Example Cross Timbers Reservoir")
+ok_plot_tsi(result, lake_name = "Arcadia Lake")
 
 # From observed AWQMS data
 obs_tsi <- all_lakes |>
