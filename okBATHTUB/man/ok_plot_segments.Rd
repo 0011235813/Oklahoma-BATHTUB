@@ -29,7 +29,7 @@ from riverine to lacustrine zones of a multi-segment reservoir, using the
 output of \code{ok_segment_summary()} or \code{ok_segment_chain()}.
 }
 \examples{
-\dontrun{
+\donttest{
 segs <- list(
   list(label = "Riverine",     surface_area_ha = 280, mean_depth_m = 3.1),
   list(label = "Transitional", surface_area_ha = 410, mean_depth_m = 4.5),

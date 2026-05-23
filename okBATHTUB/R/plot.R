@@ -588,18 +588,8 @@ ok_plot_segments <- function(segment_data,
 #'   ok_inlake()    |>
 #'   ok_tsi()
 #' ok_plot_tsi(result, lake_name = "Arcadia Lake")
-#'
-#' # From observed AWQMS data
-#' obs_tsi <- all_lakes |>
-#'   dplyr::filter(!is.na(tp_ugl), !is.na(chla_ugl), !is.na(secchi_m)) |>
-#'   dplyr::rowwise() |>
-#'   dplyr::mutate(
-#'     tsi_tp     = 14.42 * log(tp_ugl)   + 4.15,
-#'     tsi_chla   = 9.81  * log(chla_ugl) + 30.6,
-#'     tsi_secchi = 60.0  - 14.41 * log(secchi_m)
-#'   )
-#' ok_plot_tsi(obs_tsi, color_by = "eco_l3_name")
 #' }
+#'
 #'
 #' @references
 #' Carlson, R.E. (1977). A trophic state index for lakes.
