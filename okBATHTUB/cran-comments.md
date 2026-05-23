@@ -1,69 +1,85 @@
-## Resubmission notes (v0.1.10)
+## Submission notes (v0.1.7)
 
-Thank you for the review of v0.1.7. This resubmission addresses all
-four items raised:
+First-time CRAN submission. Pre-submission win-builder R-release run on
+v0.1.4 returned 1 NOTE with four items. Three have been addressed
+across v0.1.5-v0.1.7; the remaining one is the expected "new submission"
+tag plus the misspelled-words item, which are not actionable on the
+package side.
 
-### 1. References in DESCRIPTION (added linked DOIs/URLs)
+## Changes since the v0.1.4 win-builder check
 
-References in the `Description:` field now use the form requested,
-with no space after `doi:` or `https:` and angle brackets for
-auto-linking:
-
-- Walker (1985) <https://hdl.handle.net/11681/13884>
-  (U.S. Army Corps of Engineers, ERDC Knowledge Core)
-- Walker (1996) <https://hdl.handle.net/11681/4353>
-  (U.S. Army Corps of Engineers, ERDC Knowledge Core; the BATHTUB
-  Instruction Report W-96-2)
-- Carlson (1977) <doi:10.4319/lo.1977.22.2.0361>
-
-Vollenweider (1976) and Larsen and Mercier (1976) are cited by name
-only; both are pre-DOI-era journal references for which a verified
-DOI is not readily established. Adding speculative or unverified DOIs
-would risk broken links.
-
-### 2. Acronyms expanded in DESCRIPTION
-
-- *SWAT* is now spelled out as "Soil and Water Assessment Tool
-  ('SWAT')" with URL <https://swat.tamu.edu>.
-- *HAWQS* is now spelled out as "U.S. EPA Hydrologic and Water Quality
-  System ('HAWQS')" with URL <https://hawqs.tamu.edu>.
-
-### 3. Added `\value{}` to print and summary methods
-
-`man/print.okBATHTUB.Rd` and `man/summary.okBATHTUB.Rd` now contain
-`\value{}` blocks documenting that both methods return the input
-`okBATHTUB` object invisibly and describing the structure and purpose
-of the side-effect console output.
-
-### 4. Replaced `\dontrun{}` with `\donttest{}`
-
-The four `\dontrun{}` blocks in `R/plot.R` examples
-(`ok_plot_response()`, `ok_plot_scenario()`, `ok_plot_segments()`,
-`ok_plot_tsi()`) have been replaced with `\donttest{}`. These examples
-produce ggplot2 objects and require `ggplot2` (listed in `Suggests`)
-to be installed. The `\donttest{}` wrapper is the appropriate choice
-per the CRAN cookbook: examples are skipped during automated
-`R CMD check --as-cran` runs that omit Suggests packages, but remain
-runnable when users call `example()` interactively in an environment
-with `ggplot2` available.
-
-### Other items unchanged
-
-The remaining v0.1.7 NOTE items ("New submission" and "Possibly
-misspelled words: HAWQS, Mercier, Secchi, Trophic, Vollenweider") are
-expected and not actionable on the package side. All flagged words are
-intentional scientific terminology (scientist surnames, EPA acronym,
-ecology term) and are listed in `inst/WORDLIST`.
+- v0.1.5: updated `vignettes/hawqs-linkage.Rmd` EPA URL from the
+  deprecated `epa.gov/cwsrf/clean-water-state-revolving-fund-cwsrf`
+  path to the current canonical
+  `epa.gov/nps/water-quality-management-planning-grants`.
+- v0.1.6: re-enabled `URL:` and `BugReports:` in `DESCRIPTION` after
+  the GitHub repository was made public.
+- v0.1.7: corrected the GitHub URL. The repository is at
+  `0011235813/Oklahoma-BATHTUB` (capital O, hyphenated; the package
+  source lives in the `okBATHTUB/` subdirectory). Added the pkgdown
+  documentation site as the primary URL.
 
 ## Test environments
 
-* Local: Windows 11, R 4.5.x - clean check (0 errors, 0 warnings)
-* win-builder R-release (R 4.6.0) on prior v0.1.7 - 0/0/1 NOTE
-  (new-submission and spelling items, both intentional)
+* Local: Windows 11, R 4.5.3 - 0 errors, 0 warnings, 0 notes
+* win-builder R-release (R 4.6.0) on v0.1.4 - 0 errors, 0 warnings,
+  1 NOTE (URL/spelling items addressed in v0.1.5/v0.1.6)
+
+## R CMD check results
+
+Expected: 0 errors | 0 warnings | 1 NOTE (new-submission tag plus
+the spelling words noted below).
+
+## Notes for CRAN reviewers
+
+This is a first-time submission. The remaining NOTE items are:
+
+1. **"Possibly misspelled words: HAWQS, Mercier, Secchi, Trophic,
+   Vollenweider."** All five are intentional and correct:
+   - *Vollenweider* (Richard Vollenweider) and *Mercier* (Henri
+     Mercier) are scientist surnames cited in the package's primary
+     references for lake eutrophication modelling.
+   - *Secchi* is from Pietro Angelo Secchi, the 19th-century Italian
+     astronomer whose name labels the standard water-clarity
+     measurement.
+   - *HAWQS* is the U.S. EPA Hydrologic and Water Quality System
+     watershed modelling platform.
+   - *Trophic* is a standard ecology term (oligotrophic, eutrophic,
+     hypereutrophic).
+   These words are also listed in `inst/WORDLIST` for the `spelling`
+   package's checks.
+
+2. **"New submission"**: expected and not actionable for a first-time
+   package.
+
+## Package overview
+
+okBATHTUB implements empirical reservoir eutrophication modelling using
+Walker's BATHTUB Model 1 (second-order available-phosphorus
+sedimentation; Walker 1985, 1996) as the default retention model. The
+Vollenweider (1976) / Larsen-Mercier (1976) hydraulic-residence form is
+available as an alternative. The package provides three retention
+coefficient sets (`"walker"`, `"vollenweider"`, `"oklahoma"`). All are
+documented with primary literature citations. The Oklahoma coefficients
+are calibrated from publicly available state lake monitoring data; the
+full calibration provenance is bundled in `data-raw/` (build-ignored).
+
+No external services or APIs are required at install or load time.
+The package is self-contained.
+
+## Downstream dependencies
+
+None. This is a new package.
 
 ## Version history
 
-- v0.1.0 through v0.1.7: package development and pre-submission polish.
-- v0.1.10 (this submission): addresses the four items from CRAN's
-  review of v0.1.7. (Versions 0.1.8 and 0.1.9 were prepared but were
-  not successfully built into clean tarballs and not submitted as-is.)
+- v0.1.0: initial package construction (not submitted).
+- v0.1.1: internal forensic review fixed seven scientific and CRAN-policy issues.
+- v0.1.2: calibration metadata corrected to match source-of-truth XLSX.
+- v0.1.3: addressed 14 findings from a pre-submission review.
+- v0.1.4: R version compatibility, namespace cleanup, vignette labeling
+  consistency, strengthened cross-dataset consistency test.
+- v0.1.5: updated deprecated EPA URL.
+- v0.1.6: re-enabled `URL:`/`BugReports:` after public GitHub release.
+- v0.1.7: corrected GitHub repo URL (`Oklahoma-BATHTUB`, not
+  `okBATHTUB`); added pkgdown site as primary URL.

@@ -60,7 +60,7 @@ sequence of TP concentrations while holding all other parameters constant
 at the baseline values.
 }
 \examples{
-\donttest{
+\dontrun{
 baseline <- ok_load(
   inflow_m3yr   = 45e6,
   tp_inflow_ugl = 120,

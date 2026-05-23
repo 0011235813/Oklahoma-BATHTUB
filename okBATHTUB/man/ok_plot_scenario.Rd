@@ -34,7 +34,7 @@ A \code{ggplot2} object.
 key water quality metrics change across loading scenarios.
 }
 \examples{
-\donttest{
+\dontrun{
 baseline <- ok_load(inflow_m3yr = 45e6, tp_inflow_ugl = 120,
                      coefficients = "oklahoma",
                      ecoregion    = "Cross Timbers") |>

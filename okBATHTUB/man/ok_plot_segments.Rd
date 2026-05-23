@@ -16,7 +16,7 @@ ok_plot_segments(
 
 \item{metrics}{Character vector. Which metrics to plot. Any subset of
 \code{c("tp_inlake_ugl", "chla_ugl", "secchi_m", "tsi_mean",
-  "tp_retention_pct")}. Default: first four.}
+"tp_retention_pct")}. Default: first four.}
 
 \item{lake_name}{Character. Lake name for the plot title.}
 }
@@ -29,7 +29,7 @@ from riverine to lacustrine zones of a multi-segment reservoir, using the
 output of \code{ok_segment_summary()} or \code{ok_segment_chain()}.
 }
 \examples{
-\donttest{
+\dontrun{
 segs <- list(
   list(label = "Riverine",     surface_area_ha = 280, mean_depth_m = 3.1),
   list(label = "Transitional", surface_area_ha = 410, mean_depth_m = 4.5),

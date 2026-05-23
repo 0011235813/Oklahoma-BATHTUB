@@ -37,7 +37,7 @@ containing the required TSI columns (e.g. from \code{ok_scenario()}
 or a user-supplied observed-data summary).
 }
 \examples{
-\donttest{
+\dontrun{
 # From a single pipeline result
 result <- ok_load(inflow_m3yr = 45e6, tp_inflow_ugl = 120,
                    coefficients = "oklahoma",

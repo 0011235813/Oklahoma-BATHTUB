@@ -1,33 +1,3 @@
-# okBATHTUB 0.1.10
-
-Addresses the four items from CRAN's review of v0.1.7.
-
-* **References in DESCRIPTION now have linked DOIs/URLs** per CRAN
-  formatting conventions: Walker (1985), Walker (1996), and Carlson
-  (1977) are now linked via the form `authors (year) <doi:...>` or
-  `authors (year) <https:...>`. Vollenweider (1976) and Larsen and
-  Mercier (1976) remain cited by name only; both are pre-DOI-era
-  journal references for which a verified DOI is not readily
-  established.
-
-* **Expanded acronyms in DESCRIPTION:** *SWAT* is now spelled out as
-  "Soil and Water Assessment Tool" with URL <https://swat.tamu.edu>,
-  and *HAWQS* as "U.S. EPA Hydrologic and Water Quality System" with
-  URL <https://hawqs.tamu.edu>.
-
-* **Added `\value{}` to `print.okBATHTUB.Rd` and
-  `summary.okBATHTUB.Rd`** documenting that both methods return the
-  input `okBATHTUB` object invisibly and describing the structure and
-  purpose of the side-effect console output.
-
-* **Replaced `\dontrun{}` with `\donttest{}` in `R/plot.R` examples.**
-  All four affected blocks (`ok_plot_response()`, `ok_plot_scenario()`,
-  `ok_plot_segments()`, `ok_plot_tsi()`) require `ggplot2` from
-  `Suggests`. `\donttest{}` is the appropriate wrapper per the CRAN
-  cookbook: examples are skipped during automated `R CMD check --as-cran`
-  runs that omit Suggests packages, but remain runnable for users with
-  `ggplot2` installed.
-
 # okBATHTUB 0.1.7
 
 * Corrected GitHub URLs in `DESCRIPTION`. The repository is at

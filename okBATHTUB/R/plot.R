@@ -106,7 +106,7 @@ ok_theme <- function(base_size = 11, legend_position = "bottom") {
 #' @return A \code{ggplot2} object.
 #'
 #' @examples
-#' \donttest{
+#' \dontrun{
 #' baseline <- ok_load(
 #'   inflow_m3yr   = 45e6,
 #'   tp_inflow_ugl = 120,
@@ -312,7 +312,7 @@ ok_plot_response <- function(baseline,
 #' @return A \code{ggplot2} object.
 #'
 #' @examples
-#' \donttest{
+#' \dontrun{
 #' baseline <- ok_load(inflow_m3yr = 45e6, tp_inflow_ugl = 120,
 #'                      coefficients = "oklahoma",
 #'                      ecoregion    = "Cross Timbers") |>
@@ -460,7 +460,7 @@ ok_plot_scenario <- function(scenario_result,
 #' @return A \code{ggplot2} object.
 #'
 #' @examples
-#' \donttest{
+#' \dontrun{
 #' segs <- list(
 #'   list(label = "Riverine",     surface_area_ha = 280, mean_depth_m = 3.1),
 #'   list(label = "Transitional", surface_area_ha = 410, mean_depth_m = 4.5),
@@ -578,7 +578,7 @@ ok_plot_segments <- function(segment_data,
 #' @return A \code{ggplot2} object.
 #'
 #' @examples
-#' \donttest{
+#' \dontrun{
 #' # From a single pipeline result
 #' result <- ok_load(inflow_m3yr = 45e6, tp_inflow_ugl = 120,
 #'                    coefficients = "oklahoma",
