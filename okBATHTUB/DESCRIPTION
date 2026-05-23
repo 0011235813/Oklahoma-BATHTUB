@@ -1,7 +1,8 @@
 Package: okBATHTUB
-Title: Empirical Reservoir Eutrophication Modelling with Oklahoma Calibration
-Version: 0.1.8
-Authors@R:
+Title: Empirical Reservoir Eutrophication Modelling with Oklahoma
+        Calibration
+Version: 0.1.9
+Authors@R: 
     person("Jordon", "Henderson",
            role  = c("aut", "cre", "cph"),
            email = "jordon.henderson@owrb.ok.gov")
@@ -22,27 +23,23 @@ Description: Empirical reservoir water quality modelling using Walker's
     analysis. Designed to complement watershed loading models such as
     the Soil and Water Assessment Tool ('SWAT';
     <https://swat.tamu.edu>) and the U.S. EPA Hydrologic and Water
-    Quality System ('HAWQS'; <https://epahawqs.tamu.edu>) in a
+    Quality System ('HAWQS'; <https://hawqs.tamu.edu>) in a
     two-model nutrient management workflow.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.3
-Depends:
-    R (>= 4.1.0)
-Imports:
-    utils
-Suggests:
-    ggplot2 (>= 3.4.0),
-    dplyr (>= 1.1.0),
-    tidyr (>= 1.3.0),
-    stringr (>= 1.5.0),
-    knitr,
-    rmarkdown,
-    testthat (>= 3.0.0)
+Depends: R (>= 4.1.0)
+Imports: utils
+Suggests: ggplot2 (>= 3.4.0), dplyr (>= 1.1.0), tidyr (>= 1.3.0),
+        stringr (>= 1.5.0), knitr, rmarkdown, testthat (>= 3.0.0)
 Config/testthat/edition: 3
 VignetteBuilder: knitr
 LazyData: true
 URL: https://0011235813.github.io/Oklahoma-BATHTUB/,
-    https://github.com/0011235813/Oklahoma-BATHTUB
+        https://github.com/0011235813/Oklahoma-BATHTUB
 BugReports: https://github.com/0011235813/Oklahoma-BATHTUB/issues
+Config/roxygen2/version: 8.0.0
+NeedsCompilation: no
+Packaged: 2026-05-22 15:48:41 UTC; 364483
+Author: Jordon Henderson [aut, cre, cph]
+Maintainer: Jordon Henderson <jordon.henderson@owrb.ok.gov>

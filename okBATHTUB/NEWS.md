@@ -1,3 +1,24 @@
+# okBATHTUB 0.1.9
+
+Resubmission addressing the v0.1.8 CRAN pretest report.
+
+* **Updated HAWQS URL** from `https://epahawqs.tamu.edu` to
+  `https://hawqs.tamu.edu`. CRAN's incoming-feasibility check could
+  not resolve the `epa` subdomain; the bare `hawqs.tamu.edu` URL is
+  the canonical project URL cited on the EPA's own HAWQS page and
+  resolves cleanly.
+
+* **Cleaned source tarball structure.** The v0.1.8 tarball produced
+  by `devtools::build()` on the maintainer's Windows machine
+  unexpectedly included pre-rendered vignette outputs in `vignettes/`
+  (`.html` and extracted `.R` files) without the corresponding `.Rmd`
+  source files. This caused CRAN's R-devel installer to fail when
+  trying to write vignette outputs to a `doc/` directory it had not
+  created. v0.1.9 ships a clean source tarball with only `.Rmd`
+  source files in `vignettes/`, no pre-rendered outputs, and no
+  leftover `build/` cache. Package code is otherwise unchanged from
+  v0.1.8.
+
 # okBATHTUB 0.1.8
 
 Addresses the four items from CRAN's first review of v0.1.7.
