@@ -135,14 +135,13 @@ test_that("ok_reservoirs eco_l3_code values are internally consistent with eco_l
 })
 
 test_that("All ok_reservoirs eco_l3_name values are valid EPA L3 names", {
-  # Same valid-name set as test-lake-ecoregions, plus Southwestern Tablelands
-  # which contains Optima Lake (panhandle) but no calibration lakes.
+  # Standard EPA Level III ecoregions occurring in Oklahoma (US_L3NAME),
+  # per inst/extdata/ok_eco_l3/ — same set as test-lake-ecoregions.
   valid_ecoregions <- c(
-    "Central Great Plains", "Flint Hills",
-    "Central Oklahoma/Texas Plains", "Cross Timbers",
-    "Ouachita Mountains", "Ozark Highlands",
-    "South Central Plains", "Arkansas Valley",
-    "Southwestern Tablelands"
+    "High Plains", "Southwestern Tablelands", "Central Great Plains",
+    "Flint Hills", "Cross Timbers", "East Central Texas Plains",
+    "South Central Plains", "Ouachita Mountains", "Arkansas Valley",
+    "Boston Mountains", "Ozark Highlands", "Central Irregular Plains"
   )
   observed <- na.omit(unique(ok_reservoirs$eco_l3_name))
   expect_true(all(observed %in% valid_ecoregions),

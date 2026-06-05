@@ -29,12 +29,12 @@ test_that("ok_lake_ecoregions data integrity", {
     na.rm = TRUE
   ))
 
-  # max_yrs values are within the 2000-2024 calibration window (0-25)
+  # max_yrs values are within the 1998-2023 calibration window (0-26)
   for (col in c("max_yrs_tp", "max_yrs_chla", "max_yrs_secchi", "max_yrs_tn")) {
     expect_true(all(ok_lake_ecoregions[[col]] >= 0L &
-                    ok_lake_ecoregions[[col]] <= 25L,
+                    ok_lake_ecoregions[[col]] <= 26L,
                     na.rm = TRUE),
-                label = paste(col, "in [0,25]"))
+                label = paste(col, "in [0,26]"))
   }
 
   # Coordinates plausible for Oklahoma + nearby border lakes
@@ -48,10 +48,12 @@ test_that("ok_lake_ecoregions data integrity", {
 
 test_that("ok_lake_ecoregions ecoregion values are valid EPA L3 names", {
   valid_ecoregions <- c(
-    "Central Great Plains", "Flint Hills",
-    "Central Oklahoma/Texas Plains", "Cross Timbers",
-    "Ouachita Mountains", "Ozark Highlands",
-    "South Central Plains", "Arkansas Valley"
+    # Standard EPA Level III ecoregions occurring in Oklahoma
+    # (US_L3NAME), per inst/extdata/ok_eco_l3/.
+    "High Plains", "Southwestern Tablelands", "Central Great Plains",
+    "Flint Hills", "Cross Timbers", "East Central Texas Plains",
+    "South Central Plains", "Ouachita Mountains", "Arkansas Valley",
+    "Boston Mountains", "Ozark Highlands", "Central Irregular Plains"
   )
   observed <- na.omit(unique(ok_lake_ecoregions$eco_l3_name))
   expect_true(all(observed %in% valid_ecoregions))
@@ -123,11 +125,13 @@ test_that("ok_lake_ecoregion() result is usable in ok_load() pipeline", {
   expect_equal(result$meta$ecoregion, "Cross Timbers")
 })
 
-test_that("Unmapped (NA-ecoregion) lakes exist and represent border lakes", {
-  # The original lookup table includes a small number of border / out-of-state
-  # lakes where the EPA OK ecoregion shapefile returned NA. They should
-  # still have valid coordinates and lake names.
+test_that("All lakes are mapped to an ecoregion via spatial join", {
+  # As of v0.1.11 every lake is assigned an EPA Level III ecoregion by
+  # spatial join (with a nearest-feature fallback for border stations),
+  # so there are no NA-ecoregion lakes. Any future unmapped border lake
+  # must still carry a valid name and coordinates.
   unmapped <- ok_lake_ecoregions[is.na(ok_lake_ecoregions$eco_l3_name), ]
+  expect_equal(nrow(unmapped), 0L)
   if (nrow(unmapped) > 0L) {
     expect_true(all(!is.na(unmapped$lake_name)))
     expect_true(all(!is.na(unmapped$latitude)))

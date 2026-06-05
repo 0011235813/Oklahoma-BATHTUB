@@ -10,22 +10,20 @@ A data frame with one row per lake and the following columns:
 \item{lake_name}{Character. Lake name as it appeared in source
 monitoring records.}
 \item{eco_l3_code}{Character. EPA Level III ecoregion numeric code
-(as string), e.g. \code{"28"} for Cross Timbers. \code{NA} for lakes
-outside Oklahoma's ecoregion boundaries (border / out-of-state
-lakes that appeared in monitoring records).}
-\item{eco_l3_name}{Character. EPA Level III ecoregion name.
-\code{NA} for unmapped lakes (see above).}
+(as string, \code{US_L3CODE}), e.g. \code{"29"} for Cross Timbers.}
+\item{eco_l3_name}{Character. EPA Level III ecoregion name
+(\code{US_L3NAME}).}
 \item{n_sites_total}{Integer. Total number of monitoring stations
 on this lake in the source dataset.}
-\item{n_sites_tier1}{Integer. Number of stations that met the
-primary-station criteria used in the calibration workflow
-(1+ years of usable data). Always \verb{<= n_sites_total}.}
+\item{n_sites_tier1}{Integer. Number of stations with at least
+3 years each of TP, chlorophyll-a, and Secchi data (the core
+calibration parameters). Always \verb{<= n_sites_total}.}
 \item{latitude}{Numeric. Approximate lake centroid latitude
 (WGS84 decimal degrees), computed as the mean of monitoring
 station coordinates.}
 \item{longitude}{Numeric. Approximate lake centroid longitude.}
 \item{max_yrs_tp}{Integer. Maximum number of calendar years (in
-the 2000-2024 window) with any reported total phosphorus data at
+the 1998-2023 window) with any reported total phosphorus data at
 any station on the lake.}
 \item{max_yrs_chla}{Integer. Same, for chlorophyll-a.}
 \item{max_yrs_secchi}{Integer. Same, for Secchi depth.}
@@ -34,7 +32,7 @@ any station on the lake.}
 }
 \source{
 Compiled from publicly available Oklahoma lake monitoring records
-(2000-2024). Ecoregion polygons from Griffith, G.E. et al. (2004),
+(1998-2023). Ecoregion polygons from Griffith, G.E. et al. (2004),
 \emph{Ecoregions of Oklahoma}, U.S. Geological Survey, Reston, Virginia.
 See \code{data-raw/ok_ecoregion_assignment.R} in the package source for
 the assignment script.
@@ -43,16 +41,16 @@ the assignment script.
 ok_lake_ecoregions
 }
 \description{
-A data frame mapping 214 Oklahoma (and several border) lakes to their
+A data frame mapping 138 Oklahoma lakes to their
 EPA Level III ecoregion, with monitoring coverage statistics from a
-2000-2024 snapshot of publicly available state lake monitoring
+1998-2023 snapshot of publicly available state lake monitoring
 records. Useful for quickly resolving an ecoregion for use with
 \code{coefficients = "oklahoma"}, or for understanding which lakes have
 sufficient monitoring history to support empirical analysis.
 }
 \section{Coverage statistics caveats}{
 
-The \verb{n_sites_*} and \verb{max_yrs_*} columns reflect a 2000-2024 snapshot
+The \verb{n_sites_*} and \verb{max_yrs_*} columns reflect a 1998-2023 snapshot
 taken when the calibration was performed. They are \strong{not} updated
 automatically with new monitoring data. Treat them as a useful
 starting point for assessing data availability, not as a current
@@ -63,13 +61,14 @@ monitoring system directly.
 \section{Ecoregion assignment}{
 
 Ecoregion assignment uses EPA Level III boundaries (Griffith et al.
-2004) applied to lake centroid coordinates. A handful of lakes
-(5 in the current dataset) have \code{eco_l3_name = NA} either because
-they sit outside Oklahoma's ecoregion shapefile coverage (border
-lakes in TX/KS that appeared in monitoring records) or because the
-centroid fell in an ambiguous boundary zone. For these lakes,
-modelling with \code{coefficients = "oklahoma"} will fall back to the
-statewide pooled regressions.
+2004) applied by spatial join of each lake's monitoring-station
+coordinates against the bundled ecoregion polygons; each lake takes
+the ecoregion of the majority of its stations, with a
+nearest-feature fallback for stations just outside a polygon edge.
+All lakes in the current dataset are assigned an ecoregion. Lakes in
+ecoregions without an ecoregion-specific coefficient set use the
+statewide pooled regressions when modelling with
+\code{coefficients = "oklahoma"}.
 }
 
 \examples{
