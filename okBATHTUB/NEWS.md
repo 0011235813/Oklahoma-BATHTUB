@@ -1,3 +1,52 @@
+# okBATHTUB 0.1.11
+
+This release corrects a systematic error in the bundled EPA Level III
+ecoregion assignments and recalibrates the Oklahoma coefficient sets
+accordingly. **Predictions made with `coefficients = "oklahoma"` change
+for many lakes**, because lake-to-ecoregion membership and the
+ecoregion-specific regressions have both been corrected.
+
+* **Corrected ecoregion assignments.** Releases through v0.1.10 used a
+  non-standard, bespoke ecoregion code/name scheme (for example, code 27
+  was labelled "Central Oklahoma/Texas Plains", which is not an EPA Level
+  III ecoregion). v0.1.11 assigns ecoregions by spatial join of each
+  monitoring station against the authoritative EPA Level III polygons,
+  adopting the standard `US_L3CODE` / `US_L3NAME` vocabulary. Of 137 lakes
+  common to both versions, 75 were reassigned to a different EPA Level III
+  ecoregion; a further 15 carried the non-standard "Central Oklahoma/Texas
+  Plains" label and are now mapped to their correct EPA region (Central
+  Great Plains or Cross Timbers); the remaining 47 were unchanged.
+
+* **New spatial-join assignment workflow.** `data-raw/ok_ecoregion_assignment.R`
+  now performs an `sf` point-in-polygon join against the EPA Level III
+  ecoregion shapefile bundled in `inst/extdata/ok_eco_l3/`, replacing the
+  previous hardcoded lookup table.
+
+* **Reproducible calibration data source.** The coefficients are now
+  fitted from a documented static state lake-monitoring export
+  (growing-season records, 1998-2023) via `data-raw/ok_lake_data_prep.R`
+  and `data-raw/ok_recalibration.R`, replacing the previous live-database
+  pull. This makes the calibration fully reproducible from the `data-raw/`
+  scripts at the cost of a modest reduction in years-of-record depth.
+
+* **Recalibrated coefficients and new Central Great Plains set.** Under the
+  corrected assignments and a minimum-support rule (>= 5 complete-data
+  lakes, >= 15 observations, R^2 >= 0.25), only Cross Timbers and Central
+  Great Plains qualify for ecoregion-specific fits; all other ecoregions
+  use the Oklahoma statewide pooled fit. A Central Great Plains coefficient
+  set is now provided (it did not exist in v0.1.10).
+
+* **Rebuilt `ok_lake_ecoregions` dataset** (138 lakes) with the standard
+  EPA Level III codes and names.
+
+* **Sanity-check validation** against two Oklahoma reservoirs (Crowder,
+  Tom Steed) confirmed the recalibrated coefficients produce sensible
+  predictions. Comprehensive multi-lake validation is deferred to future
+  work.
+
+* **Archived v0.1.10 calibration artifacts** under `data-raw/archive/` for
+  provenance and reproducibility.
+
 # okBATHTUB 0.1.10
 
 Addresses the four items from CRAN's review of v0.1.7.

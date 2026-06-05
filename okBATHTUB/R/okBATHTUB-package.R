@@ -432,13 +432,13 @@ summary.okBATHTUB <- function(object, ...) {
 #' values (joint filter). The same filtered dataset feeds both the
 #' Chl-a-from-TP and Secchi-from-Chl-a regressions, so per-ecoregion
 #' n values are identical across the two fits. The statewide pooled
-#' total (n=250 observations from 82 lakes) is larger than the sum of
+#' total (n=186 observations from 48 lakes) is larger than the sum of
 #' the per-ecoregion fits because the pooled fit includes records from
 #' ecoregions where the per-ecoregion fit did not meet the sample size
-#' threshold (e.g. Ouachita Mountains, Central Great Plains). See
+#' threshold (e.g. Ouachita Mountains). See
 #' `data-raw/CALIBRATION_README.md` and
-#' `data-raw/ok_calibration_report.xlsx` in the package source for full
-#' provenance.
+#' `data-raw/ok_calibration_coefficients_v0111.csv` in the package source
+#' for full provenance.
 #'
 #' @section Ecoregions with ecoregion-specific fits:
 #' \itemize{
