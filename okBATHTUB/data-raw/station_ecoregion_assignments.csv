@@ -1,0 +1,650 @@
+monitoring_location_id,monitoring_location_name,lake_name,latitude,longitude,yrs_chla,yrs_secchi,yrs_tn,yrs_tp,core_calib,eco_l3_code,eco_l3_name
+120400010070-01,"Webbers Falls Reservoir, Site 1",Webbers Falls Reservoir,35.554722,-95.170556,8,7,10,10,TRUE,38,Boston Mountains
+120400010070-02,"Webbers Falls Reservoir, Site 2",Webbers Falls Reservoir,35.601667,-95.181667,8,7,10,10,TRUE,38,Boston Mountains
+120400010070-03,"Webbers Falls Reservoir, Site 3",Webbers Falls Reservoir,35.590278,-95.229444,8,7,10,10,TRUE,38,Boston Mountains
+120400010070-04,"Webbers Falls Reservoir, Site 4",Webbers Falls Reservoir,35.630556,-95.271667,8,7,10,10,TRUE,40,Central Irregular Plains
+120400010070-05,"Webbers Falls Reservoir, Site 5",Webbers Falls Reservoir,35.668611,-95.259444,8,7,10,10,TRUE,40,Central Irregular Plains
+120400010070-06,"Webbers Falls Reservoir, Site 6",Webbers Falls Reservoir,35.7,-95.231389,7,7,9,9,TRUE,38,Boston Mountains
+120400010130-01,"Greenleaf Lake, Site 1",Greenleaf Lake,35.617192,-95.166389,9,9,11,11,TRUE,38,Boston Mountains
+120400010130-02,"Greenleaf Lake, Site 2",Greenleaf Lake,35.630169,-95.159978,7,8,9,9,TRUE,38,Boston Mountains
+120400010130-03,"Greenleaf Lake, Site 3",Greenleaf Lake,35.644164,-95.152194,7,8,9,9,TRUE,38,Boston Mountains
+120400010130-04,"Greenleaf Lake, Site 4",Greenleaf Lake,35.648522,-95.140821,3,1,3,3,FALSE,38,Boston Mountains
+120400010130-05,"Greenleaf Lake, Site 5",Greenleaf Lake,35.621829,-95.16048,3,1,3,3,FALSE,38,Boston Mountains
+120410010190-01,"Bixhoma Lake, Site 1",Bixhoma Lake,35.895042,-95.793661,4,5,9,9,TRUE,29,Cross Timbers
+120410010190-02,"Bixhoma Lake, Site 2",Bixhoma Lake,35.892403,-95.800647,4,5,9,9,TRUE,29,Cross Timbers
+120410010190-03,"Bixhoma Lake, Site 3",Bixhoma Lake,35.889581,-95.794761,4,5,9,9,TRUE,29,Cross Timbers
+120420010250-01,"Shell Lake, Site 1",Shell Lake,36.181003,-96.181058,8,7,9,9,TRUE,29,Cross Timbers
+120420010250-02,"Shell Lake, Site 2",Shell Lake,36.186383,-96.167044,7,6,9,9,TRUE,29,Cross Timbers
+120420010250-03,"Shell Lake, Site 3",Shell Lake,36.193778,-96.183125,7,6,9,9,TRUE,29,Cross Timbers
+120420010250-04,"Shell Lake, Site 4",Shell Lake,36.193903,-96.17831333,3,2,3,3,FALSE,29,Cross Timbers
+120420010250-05,"Shell Lake, Site 5",Shell Lake,36.188395,-96.1795623,3,2,3,3,FALSE,29,Cross Timbers
+120420020130-01,"Lake Sahoma, Site 1",Lake Sahoma,36.029922,-96.152269,7,6,9,9,TRUE,29,Cross Timbers
+120420020130-02,"Lake Sahoma, Site 2",Lake Sahoma,36.034219,-96.154958,6,5,8,8,TRUE,29,Cross Timbers
+120420020130-03,"Lake Sahoma, Site 3",Lake Sahoma,36.035536,-96.163456,6,5,8,8,TRUE,29,Cross Timbers
+120420020130-04,"Lake Sahoma, Site 4",Lake Sahoma,36.035382,-96.168609,3,2,3,3,FALSE,29,Cross Timbers
+120420020130-05,"Lake Sahoma, Site 5",Lake Sahoma,36.032777,-96.151137,3,2,3,3,FALSE,29,Cross Timbers
+120420020300-01,"Heyburn Lake, Site 1",Heyburn Lake,35.94935,-96.297858,11,7,13,13,TRUE,29,Cross Timbers
+120420020300-02,"Heyburn Lake, Site 2",Heyburn Lake,35.948419,-96.3118,11,7,13,13,TRUE,29,Cross Timbers
+120420020300-03,"Heyburn Lake, Site 3",Heyburn Lake,35.963522,-96.300117,11,7,13,13,TRUE,29,Cross Timbers
+120420020300-04,"Heyburn Lake, Site 4",Heyburn Lake,35.952253,-96.304377,11,6,11,11,TRUE,29,Cross Timbers
+120420020300-05,"Heyburn Lake, Site 5",Heyburn Lake,35.952278,-96.319192,3,0,3,3,FALSE,29,Cross Timbers
+121300020190-01,"Waxhoma Lake, Site 1",Waxhoma Lake,36.554806,-96.115556,5,4,10,9,TRUE,29,Cross Timbers
+121300020190-02,"Waxhoma Lake, Site 2",Waxhoma Lake,36.557828,-96.109639,5,4,10,9,TRUE,29,Cross Timbers
+121300020190-03,"Waxhoma Lake, Site 3",Waxhoma Lake,36.561617,-96.10715,5,4,10,9,TRUE,29,Cross Timbers
+121300030040-01,"Birch Lake, Site 1",Birch Lake,36.533092,-96.163586,11,7,14,12,TRUE,29,Cross Timbers
+121300030040-02,"Birch Lake, Site 2",Birch Lake,36.524503,-96.174067,12,8,13,11,TRUE,29,Cross Timbers
+121300030040-03,"Birch Lake, Site 3",Birch Lake,36.521678,-96.183664,12,7,13,11,TRUE,29,Cross Timbers
+121300030040-04,"Birch Lake, Site 4",Birch Lake,36.521817,-96.207866,12,6,12,9,TRUE,29,Cross Timbers
+121300030040-05,"Birch Lake, Site 5",Birch Lake,36.515956,-96.190372,4,0,4,4,FALSE,29,Cross Timbers
+121300030230-01,"Lake Pawhuska, Site 1",Lake Pawhuska,36.645464,-96.395617,5,4,10,9,TRUE,28,Flint Hills
+121300030230-02,"Lake Pawhuska, Site 2",Lake Pawhuska,36.650842,-96.397917,6,4,9,9,TRUE,28,Flint Hills
+121300030230-03,"Lake Pawhuska, Site 3",Lake Pawhuska,36.653194,-96.398667,6,4,9,8,TRUE,28,Flint Hills
+121300030300-01,"Bluestem Lake, Site 1",Bluestem Lake,36.695208,-96.396675,9,11,14,12,TRUE,28,Flint Hills
+121300030300-02,"Bluestem Lake, Site 2",Bluestem Lake,36.699592,-96.409742,9,10,13,12,TRUE,28,Flint Hills
+121300030300-03,"Bluestem Lake, Site 3",Bluestem Lake,36.707739,-96.418303,9,10,13,13,TRUE,28,Flint Hills
+121300030300-04,"Bluestem Lake, Site 4",Bluestem Lake,36.715794,-96.427997,9,10,12,12,TRUE,28,Flint Hills
+121300030300-05,"Bluestem Lake, Site 5",Bluestem Lake,36.702446,-96.419803,3,2,4,4,FALSE,28,Flint Hills
+121300040080-01,"Skiatook Lake, Site 1",Skiatook Lake,36.350275,-96.093058,10,9,13,11,TRUE,29,Cross Timbers
+121300040080-02,"Skiatook Lake, Site 2",Skiatook Lake,36.363817,-96.134642,10,8,12,9,TRUE,29,Cross Timbers
+121300040080-03,"Skiatook Lake, Site 3",Skiatook Lake,36.379681,-96.183381,10,8,12,10,TRUE,29,Cross Timbers
+121300040080-04,"Skiatook Lake, Site 4",Skiatook Lake,36.385719,-96.233839,11,9,12,11,TRUE,29,Cross Timbers
+121300040080-05,"Skiatook Lake, Site 5",Skiatook Lake,36.407183,-96.216722,10,8,11,10,TRUE,29,Cross Timbers
+121300040080-06,"Skiatook Lake, Site 6",Skiatook Lake,36.36315,-96.169106,10,8,12,10,TRUE,29,Cross Timbers
+121300040080-07,"Skiatook Lake, Site 7",Skiatook Lake,36.326536,-96.122569,10,8,11,9,TRUE,29,Cross Timbers
+121300040330-01,"Hominy Lake, Site 1",Hominy Lake,36.408811,-96.415092,6,7,10,10,TRUE,29,Cross Timbers
+121300040330-02,"Hominy Lake, Site 2",Hominy Lake,36.406028,-96.422717,5,7,9,9,TRUE,29,Cross Timbers
+121300040330-03,"Hominy Lake, Site 3",Hominy Lake,36.398228,-96.434481,5,6,9,9,TRUE,29,Cross Timbers
+121400020090-01,"Hudson Lake, Site 1",Hudson Lake,36.806283,-96.034283,7,8,11,11,TRUE,29,Cross Timbers
+121400020090-02,"Hudson Lake, Site 2",Hudson Lake,36.813661,-96.040303,7,7,10,10,TRUE,29,Cross Timbers
+121400020090-03,"Hudson Lake, Site 3",Hudson Lake,36.820481,-96.045575,5,4,8,8,TRUE,29,Cross Timbers
+121400030020-01,"Hulah Lake, Site 1",Hulah Lake,36.930564,-96.090208,6,6,13,12,TRUE,29,Cross Timbers
+121400030020-02,"Hulah Lake, Site 2",Hulah Lake,36.953897,-96.107189,8,6,12,12,TRUE,29,Cross Timbers
+121400030020-03,"Hulah Lake, Site 3",Hulah Lake,36.925767,-96.115556,8,6,12,12,TRUE,29,Cross Timbers
+121400030020-04,"Hulah Lake, Site 4",Hulah Lake,36.941495,-96.096159,4,0,5,5,FALSE,29,Cross Timbers
+121400030020-05,"Hulah Lake, Site 5",Hulah Lake,36.931228,-96.102911,4,0,5,5,FALSE,29,Cross Timbers
+121400050020-01,"Copan Lake, Site 1",Copan Lake,36.886408,-95.967894,8,5,13,13,TRUE,40,Central Irregular Plains
+121400050020-02,"Copan Lake, Site 2",Copan Lake,36.911089,-95.956356,8,4,12,12,TRUE,40,Central Irregular Plains
+121400050020-03,"Copan Lake, Site 3",Copan Lake,36.926219,-95.952817,8,4,12,12,TRUE,40,Central Irregular Plains
+121400050020-04,"Copan Lake, Site 4",Copan Lake,36.948386,-95.940056,8,4,12,12,TRUE,40,Central Irregular Plains
+121400050020-05,"Copan Lake, Site 5",Copan Lake,36.939343,-95.955865,7,3,9,9,TRUE,40,Central Irregular Plains
+121500040020-01,"Claremore, Site 1",Claremore,36.325136,-95.579578,8,8,10,10,TRUE,40,Central Irregular Plains
+121500040020-02,"Claremore, Site 2",Claremore,36.340311,-95.572514,7,7,9,9,TRUE,40,Central Irregular Plains
+121500040020-03,"Claremore, Site 3",Claremore,36.340919,-95.559897,7,7,9,9,TRUE,40,Central Irregular Plains
+121500040020-04,"Claremore, Site 4",Claremore,36.333509,-95.57858,3,1,3,3,FALSE,40,Central Irregular Plains
+121500040020-05,"Claremore, Site 5",Claremore,36.33818,-95.562984,3,1,3,3,FALSE,40,Central Irregular Plains
+121510010020-01,"Oologah Lake, Site 1",Oologah Lake,36.422569,-95.676092,10,8,11,11,TRUE,40,Central Irregular Plains
+121510010020-02,"Oologah Lake, Site 2",Oologah Lake,36.436083000000004,-95.656497,9,7,10,10,TRUE,40,Central Irregular Plains
+121510010020-03,"Oologah Lake, Site 3",Oologah Lake,36.455378,-95.599028,9,7,10,10,TRUE,40,Central Irregular Plains
+121510010020-04,"Oologah Lake, Site 4",Oologah Lake,36.493028,-95.596817,9,7,10,10,TRUE,40,Central Irregular Plains
+121510010020-05,"Oologah Lake, Site 5",Oologah Lake,36.537147,-95.606822,9,7,10,10,TRUE,40,Central Irregular Plains
+121510010020-06,"Oologah Lake, Site 6",Oologah Lake,36.573406,-95.587617,10,8,11,11,TRUE,40,Central Irregular Plains
+121510010020-07,"Oologah Lake, Site 7",Oologah Lake,36.603967,-95.565636,9,7,10,10,TRUE,40,Central Irregular Plains
+121510010060-01,"Chelsea Reservoir, Site 1",Chelsea Reservoir,36.54229,-95.46879,2,2,2,2,FALSE,40,Central Irregular Plains
+121510010060-02,"Chelsea Reservoir, Site 2",Chelsea Reservoir,36.54269,-95.46622,2,2,2,2,FALSE,40,Central Irregular Plains
+121510010060-03,"Chelsea Reservoir, Site 3",Chelsea Reservoir,36.54363,-95.4648,2,2,2,2,FALSE,40,Central Irregular Plains
+121600010050-01,"Fort Gibson Lake, Site 1",Fort Gibson Lake,35.871667,-95.233056,10,11,13,13,TRUE,38,Boston Mountains
+121600010050-02,"Fort Gibson Lake, Site 2",Fort Gibson Lake,35.911944,-95.305556,9,9,12,12,TRUE,40,Central Irregular Plains
+121600010050-03,"Fort Gibson Lake, Site 3",Fort Gibson Lake,35.933889,-95.271389,9,9,12,12,TRUE,40,Central Irregular Plains
+121600010050-04,"Fort Gibson Lake, Site 4",Fort Gibson Lake,35.961667,-95.281111,8,10,12,12,TRUE,40,Central Irregular Plains
+121600010200-05,"Fort Gibson Lake, Site 5",Fort Gibson Lake,35.94444,-95.315833,9,10,12,12,TRUE,40,Central Irregular Plains
+121600010200-06,"Fort Gibson Lake, Site 6",Fort Gibson Lake,36.001667,-95.245,10,11,13,13,TRUE,40,Central Irregular Plains
+121600010200-07,"Fort Gibson Lake, Site 7",Fort Gibson Lake,36.031111,-95.311389,9,10,12,12,TRUE,40,Central Irregular Plains
+121600010200-08,"Fort Gibson Lake, Site 8",Fort Gibson Lake,36.049167,-95.285833,9,10,12,12,TRUE,40,Central Irregular Plains
+121600020020-01,"Lake Hudson, Site 1",Lake Hudson,36.232988,-95.179078,15,15,15,15,TRUE,39,Ozark Highlands
+121600020020-02,"Lake Hudson, Site 2",Lake Hudson,36.270294,-95.133557,14,14,14,14,TRUE,39,Ozark Highlands
+121600020020-03,"Lake Hudson, Site 3",Lake Hudson,36.263314,-95.150106,14,14,14,14,TRUE,39,Ozark Highlands
+121600020020-04,"Lake Hudson, Site 4",Lake Hudson,36.299179,-95.167404,12,13,13,13,TRUE,39,Ozark Highlands
+121600020050-01,"WR Holway, Site 1",WR Holway,36.25634,-95.102314,11,9,14,14,TRUE,39,Ozark Highlands
+121600020050-02,"WR Holway, Site 2",WR Holway,36.24564,-95.09958,10,8,13,13,TRUE,39,Ozark Highlands
+121600020050-03,"WR Holway, Site 3",WR Holway,36.256946,-95.086832,10,8,13,13,TRUE,39,Ozark Highlands
+121600020050-04,"WR Holway, Site 4",WR Holway,36.251,-95.102135,4,2,4,4,FALSE,39,Ozark Highlands
+121600020050-05,"WR Holway, Site 5",WR Holway,36.252091,-95.093118,4,2,4,4,FALSE,39,Ozark Highlands
+121600020140-05,"Lake Hudson, Site 5",Lake Hudson,36.341158,-95.163573,13,14,14,14,TRUE,39,Ozark Highlands
+121600020140-06,"Lake Hudson, Site 6",Lake Hudson,36.375849,-95.124886,12,13,13,13,TRUE,39,Ozark Highlands
+121600020140-07,"Lake Hudson, Site 7",Lake Hudson,36.401238,-95.146712,13,13,13,13,TRUE,39,Ozark Highlands
+121600020140-08,"Lake Hudson, Site 8",Lake Hudson,36.384866,-95.108341,12,12,12,12,TRUE,39,Ozark Highlands
+121600030020-01,"Grand Lake, Site 1",Grand Lake,36.474722,-95.034722,14,14,16,16,TRUE,39,Ozark Highlands
+121600030020-02,"Grand Lake, Site 2",Grand Lake,36.510278,-94.965,13,13,15,15,TRUE,39,Ozark Highlands
+121600030020-03,"Grand Lake, Site 3",Grand Lake,36.544167,-94.930278,13,12,15,15,TRUE,39,Ozark Highlands
+121600030030-04,"Grand Lake, Site 4",Grand Lake,36.603611,-94.903889,13,13,15,15,TRUE,39,Ozark Highlands
+121600030030-05,"Grand Lake, Site 5",Grand Lake,36.563611,-94.860556,14,14,15,15,TRUE,39,Ozark Highlands
+121600030030-06,"Grand Lake, Site 6",Grand Lake,36.563056,-94.769167,12,12,15,15,TRUE,39,Ozark Highlands
+121600030030-07,"Grand Lake, Site 7",Grand Lake,36.571944,-94.833056,13,13,15,15,TRUE,39,Ozark Highlands
+121600030030-08,"Grand Lake, Site 8",Grand Lake,36.622778,-94.843333,13,13,15,15,TRUE,39,Ozark Highlands
+121600030030-09,"Grand Lake, Site 9",Grand Lake,36.6375,-94.801389,13,13,14,14,TRUE,39,Ozark Highlands
+121600030040-10,"Grand Lake, Site 10",Grand Lake,36.665278,-94.770278,14,14,14,14,TRUE,39,Ozark Highlands
+121600030040-11,"Grand Lake, Site 11",Grand Lake,36.6525,-94.718333,12,12,14,14,TRUE,39,Ozark Highlands
+121600030040-12,"Grand Lake, Site 12",Grand Lake,36.698889,-94.743056,11,11,13,13,TRUE,39,Ozark Highlands
+121600030040-13,"Grand Lake, Site 13",Grand Lake,36.733333,-94.773889,11,11,11,11,TRUE,39,Ozark Highlands
+121600050020-01,"Spavinaw Lake, Site 1",Spavinaw Lake,36.382919,-95.046614,13,11,14,14,TRUE,39,Ozark Highlands
+121600050020-02,"Spavinaw Lake, Site 2",Spavinaw Lake,36.391783,-95.022142,12,10,13,13,TRUE,39,Ozark Highlands
+121600050020-03,"Spavinaw Lake, Site 3",Spavinaw Lake,36.401419,-95.005553,12,10,13,13,TRUE,39,Ozark Highlands
+121600050020-04,"Spavinaw Lake, Site 4",Spavinaw Lake,36.387454,-95.033166,4,2,4,4,FALSE,39,Ozark Highlands
+121600050020-05,"Spavinaw Lake, Site 5",Spavinaw Lake,36.39723603,-95.01400584,4,2,4,4,FALSE,39,Ozark Highlands
+121600050070-01,"Eucha Lake, Site 1",Eucha Lake,36.373889,-94.933636,14,10,13,12,TRUE,39,Ozark Highlands
+121600050070-02,"Eucha Lake, Site 2",Eucha Lake,36.349411,-94.876356,13,9,12,12,TRUE,39,Ozark Highlands
+121600050070-03,"Eucha Lake, Site 3",Eucha Lake,36.350472,-94.814033,13,10,12,12,TRUE,39,Ozark Highlands
+121600050070-04,"Eucha Lake, Site 4",Eucha Lake,36.360604,-94.897685,5,3,4,4,TRUE,39,Ozark Highlands
+121600050070-05,"Eucha Lake, Site 5",Eucha Lake,36.3437,-94.847634,5,2,4,4,FALSE,39,Ozark Highlands
+121700020020-01,"Tenkiller Ferry Lake, Site 1",Tenkiller Ferry Lake,35.600017,-95.044628,17,16,17,13,TRUE,38,Boston Mountains
+121700020020-02,"Tenkiller Ferry Lake, Site 2",Tenkiller Ferry Lake,35.674433,-94.976408,16,16,15,14,TRUE,38,Boston Mountains
+121700020020-07,"Tenkiller Ferry Lake, Site 7",Tenkiller Ferry Lake,35.639381,-95.014631,14,14,13,11,TRUE,38,Boston Mountains
+121700020220-03,"Tenkiller Ferry Lake, Site 3",Tenkiller Ferry Lake,35.73905,-94.954261,17,17,17,17,TRUE,39,Ozark Highlands
+121700020220-04,"Tenkiller Ferry Lake, Site 4",Tenkiller Ferry Lake,35.755422,-94.905072,15,14,15,15,TRUE,39,Ozark Highlands
+121700020220-05,"Tenkiller Ferry Lake, Site 5",Tenkiller Ferry Lake,35.763844,-94.8924,14,16,15,15,TRUE,39,Ozark Highlands
+121700020220-06,"Tenkiller Ferry Lake, Site 6",Tenkiller Ferry Lake,35.766339,-94.887192,14,15,15,15,TRUE,39,Ozark Highlands
+220100010050-01,"New Spiro Lake, Site 1",New Spiro Lake,35.193536,-94.616222,8,8,9,9,TRUE,37,Arkansas Valley
+220100010050-02,"New Spiro Lake, Site 2",New Spiro Lake,35.199681,-94.619847,7,7,8,8,TRUE,37,Arkansas Valley
+220100010050-03,"New Spiro Lake, Site 3",New Spiro Lake,35.207589,-94.629594,7,7,8,8,TRUE,37,Arkansas Valley
+220100020020-01,"Wister Lake, Site 1",Wister Lake,34.940133,-94.724117,9,9,11,11,TRUE,37,Arkansas Valley
+220100020020-02,"Wister Lake, Site 2",Wister Lake,34.937569,-94.758336,9,8,10,10,TRUE,37,Arkansas Valley
+220100020020-03,"Wister Lake, Site 3",Wister Lake,34.933825,-94.781606,9,8,10,10,TRUE,37,Arkansas Valley
+220100020020-04,"Wister Lake, Site 4",Wister Lake,34.930513,-94.742789,9,8,9,9,TRUE,37,Arkansas Valley
+220100020020-05,"Wister Lake, Site 5",Wister Lake,34.946338,-94.730368,9,7,8,8,TRUE,37,Arkansas Valley
+220100020060-01,"Cedar (Mena) Lake, Site 1",Cedar (Mena) Lake,34.783669,-94.693889,5,6,7,7,TRUE,36,Ouachita Mountains
+220100020060-02,"Cedar (Mena) Lake, Site 2",Cedar (Mena) Lake,34.781753,-94.696917,5,6,7,7,TRUE,36,Ouachita Mountains
+220100020060-03,"Cedar (Mena) Lake, Site 3",Cedar (Mena) Lake,34.779786,-94.697917,5,6,7,7,TRUE,36,Ouachita Mountains
+220100040100-01,"Lloyd Church, Site 1",Lloyd Church,34.881656,-95.336564,6,6,7,7,TRUE,36,Ouachita Mountains
+220100040100-02,"Lloyd Church, Site 2",Lloyd Church,34.876486,-95.337886,5,6,6,6,TRUE,36,Ouachita Mountains
+220100040100-03,"Lloyd Church, Site 3",Lloyd Church,34.875664,-95.343292,5,5,6,6,TRUE,36,Ouachita Mountains
+220100040150-01,"Lake Wayne Wallace, Site 1",Lake Wayne Wallace,34.993027,-95.356202,7,8,8,8,TRUE,37,Arkansas Valley
+220100040150-02,"Lake Wayne Wallace, Site 2",Lake Wayne Wallace,34.998718,-95.357397,7,7,8,7,TRUE,37,Arkansas Valley
+220100040150-03,"Lake Wayne Wallace, Site 3",Lake Wayne Wallace,35.001418,-95.360476,4,4,4,4,TRUE,37,Arkansas Valley
+220200020020-01,"Robert S. Kerr Reservoir, Site 1",Robert S. Kerr Reservoir,35.345342,-94.779706,7,5,11,11,TRUE,37,Arkansas Valley
+220200020020-02,"Robert S. Kerr Reservoir, Site 2",Robert S. Kerr Reservoir,35.341431,-94.827117,7,3,10,10,TRUE,37,Arkansas Valley
+220200020020-03,"Robert S. Kerr Reservoir, Site 3",Robert S. Kerr Reservoir,35.316169,-94.92435,8,4,10,10,TRUE,37,Arkansas Valley
+220200020020-04,"Robert S. Kerr Reservoir, Site 4",Robert S. Kerr Reservoir,35.358722,-94.878553,7,4,10,10,TRUE,37,Arkansas Valley
+220200020020-05,"Robert S. Kerr Reservoir, Site 5",Robert S. Kerr Reservoir,35.395186,-94.914978,7,4,10,10,TRUE,37,Arkansas Valley
+220200020020-06,"Robert S. Kerr Reservoir, Site 6",Robert S. Kerr Reservoir,35.407047,-94.965331,7,4,10,10,TRUE,37,Arkansas Valley
+220200030040-01,"Brushy Creek Reservoir, Site 1",Brushy Creek Reservoir,35.535278,-94.826944,8,6,10,10,TRUE,38,Boston Mountains
+220200030040-02,"Brushy Creek Reservoir, Site 2",Brushy Creek Reservoir,35.542222,-94.822222,7,5,9,9,TRUE,38,Boston Mountains
+220200030040-03,"Brushy Creek Reservoir, Site 3",Brushy Creek Reservoir,35.547778,-94.818333,7,5,9,9,TRUE,38,Boston Mountains
+220200030040-04,"Brushy Creek Reservoir, Site 4",Brushy Creek Reservoir,35.538508,-94.823088,4,0,4,4,FALSE,38,Boston Mountains
+220200030040-05,"Brushy Creek Reservoir, Site 5",Brushy Creek Reservoir,35.546425,-94.822327,4,0,4,4,FALSE,38,Boston Mountains
+220200030120-01,"Stilwell City Lake, Site 1",Stilwell City Lake,35.763475,-94.706228,6,6,8,8,TRUE,39,Ozark Highlands
+220200030120-02,"Stilwell City Lake, Site 2",Stilwell City Lake,35.766356,-94.713264,5,6,7,7,TRUE,39,Ozark Highlands
+220200030120-03,"Stilwell City Lake, Site 3",Stilwell City Lake,35.771508,-94.711736,5,4,7,7,TRUE,39,Ozark Highlands
+220200040030-01,"John Wells Lake, Site 1",John Wells Lake,35.226619,-95.096739,5,6,9,9,TRUE,37,Arkansas Valley
+220200040030-02,"John Wells Lake, Site 2",John Wells Lake,35.231144,-95.088494,6,6,9,9,TRUE,37,Arkansas Valley
+220200040030-03,"John Wells Lake, Site 3",John Wells Lake,35.233947,-95.081342,6,6,9,9,TRUE,37,Arkansas Valley
+220600010020-05,"Eufaula Lake, Site 5",Eufaula Lake,35.284831,-95.514717,9,8,11,11,TRUE,37,Arkansas Valley
+220600010020-06,"Eufaula Lake, Site 6",Eufaula Lake,35.307044,-95.43755,9,9,11,11,TRUE,37,Arkansas Valley
+220600010020-07,"Eufaula Lake, Site 7",Eufaula Lake,35.306775,-95.362056,11,10,13,13,TRUE,29,Cross Timbers
+220600010050-09,"Eufaula Lake, Site 9",Eufaula Lake,35.225264,-95.596286,9,8,11,11,TRUE,37,Arkansas Valley
+220600010050-10,"Eufaula Lake, Site 10",Eufaula Lake,35.2028,-95.697314,9,9,11,11,TRUE,37,Arkansas Valley
+220600010050-11,"Eufaula Lake, Site 11",Eufaula Lake,35.228856,-95.6338,11,10,13,13,TRUE,37,Arkansas Valley
+220600010060-08,"Eufaula Lake, Site 8",Eufaula Lake,35.233919,-95.49991,11,9,13,13,TRUE,37,Arkansas Valley
+220600020030-01,"Lake McAlester, Site 1",Lake McAlester,35.018469,-95.804356,12,13,16,16,TRUE,37,Arkansas Valley
+220600020030-02,"Lake McAlester, Site 2",Lake McAlester,35.029989,-95.820964,11,11,14,14,TRUE,37,Arkansas Valley
+220600020030-03,"Lake McAlester, Site 3",Lake McAlester,35.031711,-95.850161,11,11,14,14,TRUE,37,Arkansas Valley
+220600020030-04,"Lake McAlester, Site 4",Lake McAlester,35.024314,-95.811587,4,2,4,4,FALSE,37,Arkansas Valley
+220600020030-05,"Lake McAlester, Site 5",Lake McAlester,35.034488,-95.832467,4,2,4,4,FALSE,37,Arkansas Valley
+220600020050-01,"Talawanda Lake #2, Site 1",Talawanda Lake #2,34.990225,-95.793439,8,8,12,11,TRUE,37,Arkansas Valley
+220600020050-02,"Talawanda Lake #2, Site 2",Talawanda Lake #2,34.986017,-95.785778,7,6,11,10,TRUE,37,Arkansas Valley
+220600020050-03,"Talawanda Lake #2, Site 3",Talawanda Lake #2,34.984594,-95.794008,4,2,5,5,FALSE,37,Arkansas Valley
+220600020060-01,"Talawanda Lake #1, Site 1",Talawanda Lake #1,34.977739,-95.793492,7,7,11,10,TRUE,37,Arkansas Valley
+220600020060-02,"Talawanda Lake #1, Site 2",Talawanda Lake #1,34.975206,-95.788492,6,6,10,9,TRUE,37,Arkansas Valley
+220600020060-03,"Talawanda Lake #1, Site 3",Talawanda Lake #1,34.974653000000004,-95.798103,4,4,8,8,TRUE,37,Arkansas Valley
+220600030090-01,"Brown Lake, Site 1",Brown Lake,34.83542,-95.85896,5,5,5,5,TRUE,37,Arkansas Valley
+220600030090-02,"Brown Lake, Site 2",Brown Lake,34.83072,-95.86696,4,4,4,4,TRUE,37,Arkansas Valley
+220600030090-03,"Brown Lake, Site 3",Brown Lake,34.83166,-95.87748,4,4,4,4,TRUE,37,Arkansas Valley
+220600050010-12,"Eufaula Lake, Site 12",Eufaula Lake,35.200469,-95.593789,11,10,13,13,TRUE,37,Arkansas Valley
+220600050010-13,"Eufaula Lake, Site 13",Eufaula Lake,35.164397,-95.599461,9,8,11,11,TRUE,37,Arkansas Valley
+220600050010-14,"Eufaula Lake, Site 14",Eufaula Lake,35.101444,-95.647236,9,8,11,11,TRUE,37,Arkansas Valley
+220600050010-15,"Eufaula Lake, Site 15",Eufaula Lake,35.050036,-95.671122,9,8,11,11,TRUE,37,Arkansas Valley
+220600050010-16,"Eufaula Lake, Site 16",Eufaula Lake,35.019964,-95.602278,9,8,11,11,TRUE,37,Arkansas Valley
+220600050010-17,"Eufaula Lake, Site 17",Eufaula Lake,34.974711,-95.630314,9,9,11,11,TRUE,37,Arkansas Valley
+310800010011-03,"Lake Texoma, Site 3",Lake Texoma,33.957564,-96.587081,14,10,15,14,TRUE,29,Cross Timbers
+310800010011-04,"Lake Texoma, Site 4",Lake Texoma,34.007622,-96.629931,13,9,14,14,TRUE,29,Cross Timbers
+310800010040-01,"Carter Lake, Site 1",Carter Lake,34.122819,-96.795997,2,1,4,4,FALSE,29,Cross Timbers
+310800010040-02,"Carter Lake, Site 2",Carter Lake,34.127269,-96.799367,2,1,4,4,FALSE,29,Cross Timbers
+310800010040-03,"Carter Lake, Site 3",Carter Lake,34.129575,-96.805081,2,1,4,4,FALSE,29,Cross Timbers
+310800020100-01,"Arbuckle Reservoir, Site 1",Arbuckle Reservoir,34.433106,-97.026622,11,10,13,13,TRUE,29,Cross Timbers
+310800020100-02,"Arbuckle Reservoir, Site 2",Arbuckle Reservoir,34.466564,-97.038078,12,9,13,13,TRUE,29,Cross Timbers
+310800020100-03,"Arbuckle Reservoir, Site 3",Arbuckle Reservoir,34.460692,-97.012542,12,9,13,13,TRUE,29,Cross Timbers
+310800020100-04,"Arbuckle Reservoir, Site 4",Arbuckle Reservoir,34.421928,-96.986506,12,9,13,13,TRUE,29,Cross Timbers
+310800020100-05,"Arbuckle Reservoir, Site 5",Arbuckle Reservoir,34.441174,-97.014794,12,9,12,11,TRUE,29,Cross Timbers
+310800030070-01,"Ardmore City Lake, Site 1",Ardmore City Lake,34.226781,-97.153578,7,5,9,9,TRUE,29,Cross Timbers
+310800030070-02,"Ardmore City Lake, Site 2",Ardmore City Lake,34.223067,-97.154667,6,4,8,8,TRUE,29,Cross Timbers
+310800030070-03,"Ardmore City Lake, Site 3",Ardmore City Lake,34.217464,-97.153589,6,4,8,8,TRUE,29,Cross Timbers
+310800030120-01,"Rock Creek Reservoir, Site 1",Rock Creek Reservoir,34.257444,-97.179964,7,6,9,9,TRUE,29,Cross Timbers
+310800030120-02,"Rock Creek Reservoir, Site 2",Rock Creek Reservoir,34.251122,-97.181869,7,5,8,8,TRUE,29,Cross Timbers
+310800030120-03,"Rock Creek Reservoir, Site 3",Rock Creek Reservoir,34.2478,-97.189689,7,5,8,8,TRUE,29,Cross Timbers
+310800030140-01,"Lake Jean Neustadt, Site 1",Lake Jean Neustadt,34.282578,-97.167722,6,4,9,9,TRUE,29,Cross Timbers
+310800030140-02,"Lake Jean Neustadt, Site 2",Lake Jean Neustadt,34.295367,-97.162647,6,3,8,8,TRUE,29,Cross Timbers
+310800030140-03,"Lake Jean Neustadt, Site 3",Lake Jean Neustadt,34.293317,-97.178081,6,3,8,8,TRUE,29,Cross Timbers
+310800030140-04,"Lake Jean Neustadt, Site 4",Lake Jean Neustadt,34.288343,-97.165445,4,0,5,5,FALSE,29,Cross Timbers
+310800030140-05,"Lake Jean Neustadt, Site 5",Lake Jean Neustadt,34.602962,-97.171254,4,1,5,5,FALSE,27,Central Great Plains
+310800030200-01,"Mountain Lake, Site 1",Mountain Lake,34.36622,-97.28484,2,2,2,1,FALSE,29,Cross Timbers
+310800030200-02,"Mountain Lake, Site 2",Mountain Lake,34.36535,-97.27979,2,2,2,1,FALSE,29,Cross Timbers
+310800030200-03,"Mountain Lake, Site 3",Mountain Lake,34.37113,-97.28088,2,2,2,1,FALSE,29,Cross Timbers
+310810010180-01,"Pauls Valley City Lake, Site 1",Pauls Valley City Lake,34.769386,-97.204419,11,10,14,13,TRUE,27,Central Great Plains
+310810010180-02,"Pauls Valley City Lake, Site 2",Pauls Valley City Lake,34.779647,-97.203997,12,10,14,13,TRUE,27,Central Great Plains
+310810010180-03,"Pauls Valley City Lake, Site 3",Pauls Valley City Lake,34.786933,-97.211808,11,9,13,12,TRUE,27,Central Great Plains
+310810010180-04,"Pauls Valley City Lake, Site 4",Pauls Valley City Lake,34.773945,-97.201747,5,1,5,5,FALSE,27,Central Great Plains
+310810010180-05,"Pauls Valley City Lake, Site 5",Pauls Valley City Lake,34.78337,-97.207739,5,1,5,5,FALSE,27,Central Great Plains
+310810010186-01,"RC Longmire Lake, Site 1",RC Longmire Lake,34.745889,-97.056636,8,6,10,10,TRUE,29,Cross Timbers
+310810010186-02,"RC Longmire Lake, Site 2",RC Longmire Lake,34.75152,-97.051084,10,7,11,11,TRUE,29,Cross Timbers
+310810010186-03,"RC Longmire Lake, Site 3",RC Longmire Lake,34.765773,-97.046768,10,7,11,11,TRUE,29,Cross Timbers
+310810010186-04,"RC Longmire Lake, Site 4",RC Longmire Lake,34.7506,-97.044665,5,1,5,5,FALSE,29,Cross Timbers
+310810010186-05,"RC Longmire Lake, Site 5",RC Longmire Lake,34.755331,-97.052088,5,1,5,5,FALSE,29,Cross Timbers
+310810010220-01,"Wiley Post Memorial (Maysville) Lake, Site 1",Wiley Post Memorial (Maysville) Lake,34.863672,-97.383761,7,5,7,7,TRUE,27,Central Great Plains
+310810010220-02,"Wiley Post Memorial (Maysville) Lake, Site 2",Wiley Post Memorial (Maysville) Lake,34.865494,-97.379672,7,5,7,7,TRUE,27,Central Great Plains
+310810010220-03,"Wiley Post Memorial (Maysville) Lake, Site 3",Wiley Post Memorial (Maysville) Lake,34.868964,-97.372544,7,6,7,7,TRUE,27,Central Great Plains
+310810010220-04,"Wiley Post Memorial (Maysville) Lake, Site 4",Wiley Post Memorial (Maysville) Lake,34.86988,-97.38199,6,5,6,6,TRUE,27,Central Great Plains
+310810010220-05,"Wiley Post Memorial (Maysville) Lake, Site 5",Wiley Post Memorial (Maysville) Lake,34.865206,-97.387188,3,2,3,3,FALSE,27,Central Great Plains
+310810040050-01,"Fuqua Lake, Site 1",Fuqua Lake,34.600833,-97.671111,11,9,12,11,TRUE,29,Cross Timbers
+310810040050-02,"Fuqua Lake, Site 2",Fuqua Lake,34.616944,-97.690833,10,9,12,11,TRUE,29,Cross Timbers
+310810040050-03,"Fuqua Lake, Site 3",Fuqua Lake,34.617222,-97.688056,11,9,12,12,TRUE,29,Cross Timbers
+310810040050-04,"Fuqua Lake, Site 4",Fuqua Lake,34.625,-97.6975,11,9,12,12,TRUE,29,Cross Timbers
+310810040050-05,"Fuqua Lake, Site 5",Fuqua Lake,34.594167,-97.687222,11,9,12,12,TRUE,29,Cross Timbers
+310810040080-01,"Duncan Lake, Site 1",Duncan Lake,34.519431,-97.811086,7,5,10,10,TRUE,29,Cross Timbers
+310810040080-02,"Duncan Lake, Site 2",Duncan Lake,34.519869,-97.815278,7,5,10,10,TRUE,29,Cross Timbers
+310810040080-03,"Duncan Lake, Site 3",Duncan Lake,34.519633,-97.819167,6,5,9,9,TRUE,29,Cross Timbers
+310810040080-04,"Duncan Lake, Site 4",Duncan Lake,34.515948,-97.812525,3,0,4,4,FALSE,29,Cross Timbers
+310810040080-05,"Duncan Lake, Site 5",Duncan Lake,34.517953,-97.821879,3,0,4,4,FALSE,29,Cross Timbers
+310810040120-01,"Clear Creek Lake, Site 1",Clear Creek Lake,34.585278,-97.840833,10,8,12,12,TRUE,29,Cross Timbers
+310810040120-02,"Clear Creek Lake, Site 2",Clear Creek Lake,34.596667,-97.844167,10,8,12,12,TRUE,29,Cross Timbers
+310810040120-03,"Clear Creek Lake, Site 3",Clear Creek Lake,34.612778,-97.849167,9,7,11,11,TRUE,29,Cross Timbers
+310810040120-04,"Clear Creek Lake, Site 4",Clear Creek Lake,34.590081,-97.842302,3,0,4,4,FALSE,29,Cross Timbers
+310810040120-05,"Clear Creek Lake, Site 5",Clear Creek Lake,34.603268,-97.847978,3,1,4,4,FALSE,29,Cross Timbers
+310810040150-01,"Humphreys Lake, Site 1",Humphreys Lake,34.586667,-97.885278,13,10,14,13,TRUE,29,Cross Timbers
+310810040150-02,"Humphreys Lake, Site 2",Humphreys Lake,34.593333,-97.894444,13,9,13,13,TRUE,29,Cross Timbers
+310810040150-03,"Humphreys Lake, Site 3",Humphreys Lake,34.598611,-97.902778,13,9,13,13,TRUE,29,Cross Timbers
+310810040150-04,"Humphreys Lake, Site 4",Humphreys Lake,34.58891,-97.890036,4,0,4,4,FALSE,29,Cross Timbers
+310810040150-05,"Humphreys Lake, Site 5",Humphreys Lake,34.602962,-97.899259,4,0,4,4,FALSE,29,Cross Timbers
+310810050060-01,"Taylor (Marlow) Lake, Site 1",Taylor (Marlow) Lake,34.749603,-97.921542,8,8,11,11,TRUE,29,Cross Timbers
+310810050060-02,"Taylor (Marlow) Lake, Site 2",Taylor (Marlow) Lake,34.750483,-97.927836,11,8,11,11,TRUE,29,Cross Timbers
+310810050060-03,"Taylor (Marlow) Lake, Site 3",Taylor (Marlow) Lake,34.752672,-97.932156,11,8,11,11,TRUE,29,Cross Timbers
+310820020070-01,"Lake Louis Burtschi, Site 1",Lake Louis Burtschi,34.964742,-98.064144,4,2,4,4,FALSE,29,Cross Timbers
+310820020070-02,"Lake Louis Burtschi, Site 2",Lake Louis Burtschi,34.969219,-98.073494,4,2,4,4,FALSE,29,Cross Timbers
+310820020070-03,"Lake Louis Burtschi, Site 3",Lake Louis Burtschi,34.96767,-98.068135,4,2,4,4,FALSE,29,Cross Timbers
+310830020110-01,"Lake Vanderwork, Site 1",Lake Vanderwork,35.16295,-98.824381,3,2,6,6,FALSE,27,Central Great Plains
+310830020110-02,"Lake Vanderwork, Site 2",Lake Vanderwork,35.167878,-98.826819,4,2,6,6,FALSE,27,Central Great Plains
+310830020110-03,"Lake Vanderwork, Site 3",Lake Vanderwork,35.171822,-98.830539,4,2,6,6,FALSE,27,Central Great Plains
+310830030280-01,"Clinton Lake, Site 1",Clinton Lake,35.435214,-99.221256,6,3,9,8,TRUE,27,Central Great Plains
+310830030280-02,"Clinton Lake, Site 2",Clinton Lake,35.434347,-99.228056,6,3,8,8,TRUE,27,Central Great Plains
+310830030280-03,"Clinton Lake, Site 3",Clinton Lake,35.429058,-99.223117,6,3,8,8,TRUE,27,Central Great Plains
+310830030280-04,"Clinton Lake, Site 4",Clinton Lake,35.436884,-99.223782,4,0,3,3,FALSE,27,Central Great Plains
+310830030280-05,"Clinton Lake, Site 5",Clinton Lake,35.431257,-99.220936,4,0,3,3,FALSE,27,Central Great Plains
+310830040020-01,"Lake Chickasha, Site 1",Lake Chickasha,35.131989,-98.132894,13,9,15,15,TRUE,27,Central Great Plains
+310830040020-02,"Lake Chickasha, Site 2",Lake Chickasha,35.147367,-98.150164,13,9,15,14,TRUE,29,Cross Timbers
+310830040020-03,"Lake Chickasha, Site 3",Lake Chickasha,35.149952999999996,-98.130714,13,10,15,15,TRUE,27,Central Great Plains
+310830040020-04,"Lake Chickasha, Site 4",Lake Chickasha,35.135586000000004,-98.140212,4,1,4,4,FALSE,27,Central Great Plains
+310830040020-05,"Lake Chickasha, Site 5",Lake Chickasha,35.143725,-98.136802,4,0,4,4,FALSE,27,Central Great Plains
+310830060020-01,"Fort Cobb Reservoir, Site 1",Fort Cobb Reservoir,35.162153000000004,-98.456836,13,11,15,15,TRUE,27,Central Great Plains
+310830060020-02,"Fort Cobb Reservoir, Site 2",Fort Cobb Reservoir,35.180036,-98.462275,13,10,15,15,TRUE,27,Central Great Plains
+310830060020-03,"Fort Cobb Reservoir, Site 3",Fort Cobb Reservoir,35.189733,-98.473447,13,10,15,15,TRUE,27,Central Great Plains
+310830060020-04,"Fort Cobb Reservoir, Site 4",Fort Cobb Reservoir,35.219481,-98.509489,13,10,15,15,TRUE,27,Central Great Plains
+310830060020-05,"Fort Cobb Reservoir, Site 5",Fort Cobb Reservoir,35.208036,-98.491072,13,10,15,15,TRUE,27,Central Great Plains
+310830060020-06,"Fort Cobb Reservoir, Site 6",Fort Cobb Reservoir,35.219192,-98.480425,6,3,8,8,TRUE,27,Central Great Plains
+310830060120-001RS,"Crowder Lake, Cobb","Crowder Lake, Cobb",35.42037778,-98.71290833,2,0,2,0,FALSE,27,Central Great Plains
+310830060120-002RS,"Crowder Lake, Tail","Crowder Lake, Tail",35.39259167,-98.70006944,2,0,2,0,FALSE,27,Central Great Plains
+310830060130-01,"Crowder Lake, Site 1",Crowder Lake,35.394658,-98.701731,13,13,13,13,TRUE,27,Central Great Plains
+310830060130-02,"Crowder Lake, Site 2",Crowder Lake,35.399803,-98.707356,13,13,13,13,TRUE,27,Central Great Plains
+310830060130-03,"Crowder Lake, Site 3",Crowder Lake,35.407472,-98.710431,13,13,13,13,TRUE,27,Central Great Plains
+310840010020-01,"Foss Reservoir,  Site 1",Foss Reservoir,35.539364,-99.189006,13,11,15,15,TRUE,27,Central Great Plains
+310840010020-02,"Foss Reservoir, Site 2",Foss Reservoir,35.562039,-99.210106,12,9,14,14,TRUE,27,Central Great Plains
+310840010020-03,"Foss Reservoir, Site 3",Foss Reservoir,35.577531,-99.235167,12,10,14,14,TRUE,27,Central Great Plains
+310840010020-04,"Foss Reservoir, Site 4",Foss Reservoir,35.601983,-99.232658,12,10,14,14,TRUE,27,Central Great Plains
+310840010020-05,"Foss Reservoir, Site 5",Foss Reservoir,35.611087,-99.261894,12,10,11,11,TRUE,27,Central Great Plains
+311100010020-01,"Lake Texoma, Site 1",Lake Texoma,33.829969,-96.576756,14,10,14,13,TRUE,33,East Central Texas Plains
+311100010020-02,"Lake Texoma, Site 2",Lake Texoma,33.893017,-96.611267,13,9,14,13,TRUE,33,East Central Texas Plains
+311100010030-05,"Lake Texoma, Site 5",Lake Texoma,33.904456,-96.67805,14,10,15,14,TRUE,29,Cross Timbers
+311100010030-06,"Lake Texoma, Site 6",Lake Texoma,33.856039,-96.691514,13,9,14,14,TRUE,29,Cross Timbers
+311100010030-07,"Lake Texoma, Site 7",Lake Texoma,33.828142,-96.737644,13,10,14,14,TRUE,29,Cross Timbers
+311100010030-08,"Lake Texoma, Site 8",Lake Texoma,33.846936,-96.780069,13,10,14,14,TRUE,29,Cross Timbers
+311100010030-09,"Lake Texoma, Site 9",Lake Texoma,33.819892,-96.805361,14,11,15,15,TRUE,29,Cross Timbers
+311100010030-10,"Lake Texoma, Site 10",Lake Texoma,33.785928,-96.796225,13,10,14,14,TRUE,29,Cross Timbers
+311100010030-11,"Lake Texoma, Site 11",Lake Texoma,33.868203,-96.838269,13,10,14,14,TRUE,29,Cross Timbers
+311100010080-12,"Lake Texoma, Site 12",Lake Texoma,33.894283,-96.888758,14,11,15,15,TRUE,29,Cross Timbers
+311100010080-13,"Lake Texoma, Site 13",Lake Texoma,33.942519,-96.907375,13,10,14,14,TRUE,29,Cross Timbers
+311100020090-01,"Lake Murray, Site 1",Lake Murray,34.031111,-97.063889,10,8,12,5,TRUE,29,Cross Timbers
+311100020090-02,"Lake Murray, Site 2",Lake Murray,34.061111,-97.066389,10,9,11,6,TRUE,29,Cross Timbers
+311100020090-03,"Lake Murray, Site 3",Lake Murray,34.095,-97.064722,10,10,11,8,TRUE,29,Cross Timbers
+311100020090-04,"Lake Murray, Site 4",Lake Murray,34.074444,-97.088333,10,9,11,6,TRUE,29,Cross Timbers
+311100020090-05,"Lake Murray, Site 5",Lake Murray,34.118889,-97.105,10,9,11,9,TRUE,29,Cross Timbers
+311100030130-01,"Healdton Lake, Site 1",Healdton Lake,34.236464,-97.449992,7,7,8,8,TRUE,29,Cross Timbers
+311100030130-02,"Healdton Lake, Site 2",Healdton Lake,34.241186,-97.45275,6,6,7,7,TRUE,29,Cross Timbers
+311100030130-03,"Healdton Lake, Site 3",Healdton Lake,34.242831,-97.457306,6,6,6,6,TRUE,29,Cross Timbers
+311100030130-04,"Healdton Lake, Site 4",Healdton Lake,34.243998,-97.460361,2,1,1,1,FALSE,29,Cross Timbers
+311100030130-05,"Healdton Lake, Site 5",Healdton Lake,34.245512,-97.448915,2,1,1,1,FALSE,29,Cross Timbers
+311100040170-01,"Comanche Lake, Site 1",Comanche Lake,34.368333,-97.890022,6,5,9,7,TRUE,27,Central Great Plains
+311100040170-02,"Comanche Lake, Site 2",Comanche Lake,34.376275,-97.890092,7,3,8,8,TRUE,29,Cross Timbers
+311100040170-03,"Comanche Lake, Site 3",Comanche Lake,34.385828,-97.889406,7,4,9,9,TRUE,29,Cross Timbers
+311210000020-01,"Waurika Lake, Site 1",Waurika Lake,34.234869,-98.046964,9,13,13,12,TRUE,27,Central Great Plains
+311210000020-02,"Waurika Lake, Site 2",Waurika Lake,34.261369,-98.051103,11,12,12,12,TRUE,27,Central Great Plains
+311210000020-03,"Waurika Lake, Site 3",Waurika Lake,34.289206,-98.083453,10,12,12,12,TRUE,27,Central Great Plains
+311210000020-04,"Waurika Lake, Site 4",Waurika Lake,34.301625,-98.110581,11,13,13,12,TRUE,27,Central Great Plains
+311210000020-05,"Waurika Lake, Site 5",Waurika Lake,34.321854,-98.132833,10,10,10,10,TRUE,27,Central Great Plains
+311300010080-01,"Walters (Dave Boyer) Lake, Site 1",Walters (Dave Boyer) Lake,34.376239,-98.334631,4,4,8,7,TRUE,27,Central Great Plains
+311300010080-02,"Walters (Dave Boyer) Lake, Site 2",Walters (Dave Boyer) Lake,34.373942,-98.337972,5,4,7,7,TRUE,27,Central Great Plains
+311300010080-03,"Walters (Dave Boyer) Lake, Site 3",Walters (Dave Boyer) Lake,34.375031,-98.343414,5,4,7,7,TRUE,27,Central Great Plains
+311300030020-01,"Lake Ellsworth, Site 1",Lake Ellsworth,34.795461,-98.366422,12,8,13,12,TRUE,27,Central Great Plains
+311300030020-02,"Lake Ellsworth, Site 2",Lake Ellsworth,34.821847,-98.355961,12,7,13,13,TRUE,27,Central Great Plains
+311300030020-03,"Lake Ellsworth, Site 3",Lake Ellsworth,34.8574,-98.362022,12,7,13,13,TRUE,27,Central Great Plains
+311300030020-04,"Lake Ellsworth, Site 4",Lake Ellsworth,34.817625,-98.339705,11,7,12,12,TRUE,27,Central Great Plains
+311300030020-05,"Lake Ellsworth, Site 5",Lake Ellsworth,34.84256,-98.358422,7,2,7,7,FALSE,27,Central Great Plains
+311300040050-01,"Elmer Thomas Lake, Site 1",Elmer Thomas Lake,34.727492,-98.515336,8,3,10,9,TRUE,27,Central Great Plains
+311300040050-02,"Elmer Thomas Lake, Site 2",Elmer Thomas Lake,34.725258,-98.520411,8,2,10,8,FALSE,27,Central Great Plains
+311300040050-03,"Elmer Thomas Lake, Site 3",Elmer Thomas Lake,34.725706,-98.528747,8,3,9,9,TRUE,27,Central Great Plains
+311300040050-04,"Elmer Thomas Lake, Site 4",Elmer Thomas Lake,34.720333,-98.526819,8,1,7,8,FALSE,27,Central Great Plains
+311300040050-05,"Elmer Thomas Lake, Site 5",Elmer Thomas Lake,34.729766,-98.521734,7,2,8,8,FALSE,27,Central Great Plains
+311300040070-01,"Lake Lawtonka, Site 1",Lake Lawtonka,34.737367,-98.50345,13,10,15,15,TRUE,27,Central Great Plains
+311300040070-02,"Lake Lawtonka, Site 2",Lake Lawtonka,34.748669,-98.501594,11,9,14,14,TRUE,27,Central Great Plains
+311300040070-03,"Lake Lawtonka, Site 3",Lake Lawtonka,34.760511,-98.507839,12,9,14,14,TRUE,27,Central Great Plains
+311300040070-04,"Lake Lawtonka, Site 4",Lake Lawtonka,34.771281,-98.523144,12,9,13,13,TRUE,27,Central Great Plains
+311300040070-05,"Lake Lawtonka, Site 5",Lake Lawtonka,34.764314,-98.517641,5,2,5,5,FALSE,27,Central Great Plains
+311310030120-01,"Lake Frederick, Site 1",Lake Frederick,34.513272,-98.8876,10,9,12,11,TRUE,27,Central Great Plains
+311310030120-02,"Lake Frederick, Site 2",Lake Frederick,34.526969,-98.881944,10,8,11,11,TRUE,27,Central Great Plains
+311310030120-03,"Lake Frederick, Site 3",Lake Frederick,34.542636,-98.8815,10,8,11,11,TRUE,27,Central Great Plains
+311310030120-04,"Lake Frederick, Site 4",Lake Frederick,34.525915,-98.888384,5,1,4,4,FALSE,27,Central Great Plains
+311310030120-05,"Lake Frederick, Site 5",Lake Frederick,34.534711,-98.879471,5,1,4,4,FALSE,27,Central Great Plains
+311500020060-01,"Tom Steed Reservoir, Site 1",Tom Steed Reservoir,34.749953,-98.968383,11,9,14,14,TRUE,27,Central Great Plains
+311500020060-02,"Tom Steed Reservoir, Site 2",Tom Steed Reservoir,34.782683,-98.992947,11,9,13,13,TRUE,27,Central Great Plains
+311500020060-03,"Tom Steed Reservoir, Site 3",Tom Steed Reservoir,34.757406,-99.019192,11,8,14,14,TRUE,27,Central Great Plains
+311500020060-04,"Tom Steed Reservoir, Site 4",Tom Steed Reservoir,34.772099,-98.972794,4,2,5,5,FALSE,27,Central Great Plains
+311500020060-05,"Tom Steed Reservoir, Site 5",Tom Steed Reservoir,34.758736,-99.000557,4,2,5,5,FALSE,27,Central Great Plains
+311500020060-06,"Tom Steed Reservoir, Site 6",Tom Steed Reservoir,34.74027,-98.98759,2,3,3,2,FALSE,27,Central Great Plains
+311500030060-01,"Rocky Lake, Site 1",Rocky Lake,35.167161,-99.074258,5,5,7,7,TRUE,27,Central Great Plains
+311500030060-02,"Rocky Lake, Site 2",Rocky Lake,35.173031,-99.076792,6,5,8,8,TRUE,27,Central Great Plains
+311500030060-03,"Rocky Lake, Site 3",Rocky Lake,35.183122,-99.073808,6,5,8,8,TRUE,27,Central Great Plains
+311500030060-04,"Rocky Lake, Site 4",Rocky Lake,35.176941,-99.078844,2,1,2,2,FALSE,27,Central Great Plains
+311500030060-05,"Rocky Lake, Site 5",Rocky Lake,35.171582,-99.072444,2,1,2,2,FALSE,27,Central Great Plains
+311500030120-01,"Elk City Lake, Site 1",Elk City Lake,35.360419,-99.407789,3,2,6,6,FALSE,27,Central Great Plains
+311500030120-02,"Elk City Lake, Site 2",Elk City Lake,35.361383,-99.410417,3,2,6,6,FALSE,27,Central Great Plains
+311500030120-03,"Elk City Lake, Site 3",Elk City Lake,35.366617,-99.417672,3,2,6,6,FALSE,27,Central Great Plains
+311510010020-01,"Altus Reservoir, Site 1",Altus Reservoir,34.887219,-99.294858,9,8,11,11,TRUE,27,Central Great Plains
+311510010020-02,"Altus Reservoir, Site 2",Altus Reservoir,34.902472,-99.293703,8,7,10,10,TRUE,27,Central Great Plains
+311510010020-03,"Altus Reservoir, Site 3",Altus Reservoir,34.927333,-99.313008,7,7,10,10,TRUE,27,Central Great Plains
+311510010020-04,"Altus Reservoir, Site 4",Altus Reservoir,34.958308,-99.332197,6,4,8,8,TRUE,27,Central Great Plains
+311510010020-05,"Altus Reservoir, Site 5",Altus Reservoir,34.92359,-99.29111,3,2,3,3,FALSE,27,Central Great Plains
+410210020020-01,"Pine Creek Lake, Site 1",Pine Creek Lake,34.113231,-95.078511,13,11,15,14,TRUE,36,Ouachita Mountains
+410210020020-02,"Pine Creek Lake, Site 2",Pine Creek Lake,34.108086,-95.100736,12,10,14,13,TRUE,35,South Central Plains
+410210020020-03,"Pine Creek Lake, Site 3",Pine Creek Lake,34.136406,-95.083153,12,10,14,14,TRUE,36,Ouachita Mountains
+410210020020-04,"Pine Creek Lake, Site 4",Pine Creek Lake,34.16255,-95.11005,12,10,14,13,TRUE,36,Ouachita Mountains
+410210020020-05,"Pine Creek Lake, Site 5",Pine Creek Lake,34.18341,-95.108992,12,10,12,12,TRUE,36,Ouachita Mountains
+410210050020-01,"Broken Bow Lake, Site 1",Broken Bow Lake,34.1475,-94.683056,11,9,13,9,TRUE,36,Ouachita Mountains
+410210050020-02,"Broken Bow Lake, Site 2",Broken Bow Lake,34.161944,-94.656944,10,8,12,9,TRUE,36,Ouachita Mountains
+410210050020-03,"Broken Bow Lake, Site 3",Broken Bow Lake,34.186944,-94.691667,10,8,12,9,TRUE,36,Ouachita Mountains
+410210050020-04,"Broken Bow Lake, Site 4",Broken Bow Lake,34.189167,-94.718611,10,8,12,8,TRUE,36,Ouachita Mountains
+410210050020-05,"Broken Bow Lake, Site 5",Broken Bow Lake,34.206389,-94.656111,10,8,12,10,TRUE,36,Ouachita Mountains
+410210050020-06,"Broken Bow Lake, Site 6",Broken Bow Lake,34.225833,-94.677222,11,10,13,10,TRUE,36,Ouachita Mountains
+410210050020-07,"Broken Bow Lake, Site 7",Broken Bow Lake,34.246944,-94.68,10,8,12,11,TRUE,36,Ouachita Mountains
+410210050020-08,"Broken Bow Lake, Site 8",Broken Bow Lake,34.262222,-94.683056,10,9,12,11,TRUE,36,Ouachita Mountains
+410300010040-01,"Lake Raymond Gary, Site 1",Lake Raymond Gary,33.991769,-95.259231,4,3,6,6,TRUE,35,South Central Plains
+410300010040-02,"Lake Raymond Gary, Site 2",Lake Raymond Gary,33.999692,-95.263342,5,3,6,6,TRUE,35,South Central Plains
+410300010040-03,"Lake Raymond Gary, Site 3",Lake Raymond Gary,34.015433,-95.260297,5,3,6,6,TRUE,35,South Central Plains
+410300010040-04,"Lake Raymond Gary, Site 4",Lake Raymond Gary,33.992956,-95.264732,3,1,3,3,FALSE,35,South Central Plains
+410300010040-05,"Lake Raymond Gary, Site 5",Lake Raymond Gary,34.005453,-95.263905,3,1,3,3,FALSE,35,South Central Plains
+410300020020-01,"Hugo Lake, Site 1",Hugo Lake,34.012039,-95.383303,9,6,10,10,TRUE,35,South Central Plains
+410300020020-02,"Hugo Lake, Site 2",Hugo Lake,34.043547,-95.401725,8,5,9,9,TRUE,35,South Central Plains
+410300020020-03,"Hugo Lake, Site 3",Hugo Lake,34.074478,-95.406311,8,5,9,9,TRUE,35,South Central Plains
+410300020020-04,"Hugo Lake, Site 4",Hugo Lake,34.084953,-95.431139,8,5,9,9,TRUE,35,South Central Plains
+410300020020-05,"Hugo Lake, Site 5",Hugo Lake,34.096556,-95.424531,8,5,9,9,TRUE,35,South Central Plains
+410300020220-01,"Lake Ozzie Cobb, Site 1",Lake Ozzie Cobb,34.243917,-95.388631,5,2,5,5,FALSE,36,Ouachita Mountains
+410300020220-02,"Lake Ozzie Cobb, Site 2",Lake Ozzie Cobb,34.246222,-95.387464,5,2,5,5,FALSE,36,Ouachita Mountains
+410300020220-03,"Lake Ozzie Cobb, Site 3",Lake Ozzie Cobb,34.248381,-95.386586,5,2,5,5,FALSE,36,Ouachita Mountains
+410300030780-01,"Clayton Lake, Site 1",Clayton Lake,34.54279,-95.30897,2,2,2,1,FALSE,36,Ouachita Mountains
+410300030780-02,"Clayton Lake, Site 2",Clayton Lake,34.53726,-95.30805,2,2,2,1,FALSE,36,Ouachita Mountains
+410300030780-03,"Clayton Lake, Site 3",Clayton Lake,34.54136,-95.31193,1,1,1,1,FALSE,36,Ouachita Mountains
+410310010050-01,"Lake Nanih Waiya, Site 1",Lake Nanih Waiya,34.631242,-95.299314,3,0,5,5,FALSE,36,Ouachita Mountains
+410310010050-02,"Lake Nanih Waiya, Site 2",Lake Nanih Waiya,34.633972,-95.300202,4,0,4,4,FALSE,36,Ouachita Mountains
+410310010050-03,"Lake Nanih Waiya, Site 3",Lake Nanih Waiya,34.636039,-95.300509,4,0,4,4,FALSE,36,Ouachita Mountains
+410310010220-01,"Carl Albert Lake, Site 1",Carl Albert Lake,34.767789,-95.068258,4,3,5,5,TRUE,36,Ouachita Mountains
+410310010220-02,"Carl Albert Lake, Site 2",Carl Albert Lake,34.772489,-95.068711,3,2,4,4,FALSE,36,Ouachita Mountains
+410310010220-03,"Carl Albert Lake, Site 3",Carl Albert Lake,34.776803,-95.067639,3,2,4,4,FALSE,36,Ouachita Mountains
+410310030020-01,"Sardis Lake, Site 1",Sardis Lake,34.632086,-95.350847,10,9,12,11,TRUE,36,Ouachita Mountains
+410310030020-02,"Sardis Lake, Site 2",Sardis Lake,34.656472,-95.454328,9,7,10,9,TRUE,36,Ouachita Mountains
+410310030020-03,"Sardis Lake, Site 3",Sardis Lake,34.677492,-95.3738,9,7,10,9,TRUE,36,Ouachita Mountains
+410310030020-04,"Sardis Lake, Site 4",Sardis Lake,34.679075,-95.334831,9,7,10,9,TRUE,36,Ouachita Mountains
+410310030020-05,"Sardis Lake, Site 5",Sardis Lake,34.656814,-95.388769,9,7,10,9,TRUE,36,Ouachita Mountains
+410400060040-01,"Coalgate City Lake, Site 1",Coalgate City Lake,34.57175,-96.233131,6,3,7,7,TRUE,37,Arkansas Valley
+410400060040-02,"Coalgate City Lake, Site 2",Coalgate City Lake,34.578842,-96.231875,5,2,6,6,FALSE,37,Arkansas Valley
+410400060040-03,"Coalgate City Lake, Site 3",Coalgate City Lake,34.586178,-96.231597,5,2,6,6,FALSE,37,Arkansas Valley
+410400060040-04,"Coalgate City Lake, Site 4",Coalgate City Lake,34.582404,-96.234442,4,0,4,4,FALSE,37,Arkansas Valley
+410400060040-05,"Coalgate City Lake, Site 5",Coalgate City Lake,34.56991,-96.240125,4,0,4,4,FALSE,37,Arkansas Valley
+410400070020-01,"McGee Creek Reservoir, Site 1",McGee Creek Reservoir,34.313364,-95.874431,11,8,11,10,TRUE,36,Ouachita Mountains
+410400070020-02,"McGee Creek Reservoir, Site 2",McGee Creek Reservoir,34.359761,-95.870411,10,7,10,9,TRUE,36,Ouachita Mountains
+410400070020-03,"McGee Creek Reservoir, Site 3",McGee Creek Reservoir,34.332319,-95.913739,10,7,10,9,TRUE,36,Ouachita Mountains
+410400070020-04,"McGee Creek Reservoir, Site 4",McGee Creek Reservoir,34.375575,-95.900186,10,7,10,9,TRUE,36,Ouachita Mountains
+410400070020-05,"McGee Creek Reservoir, Site 5",McGee Creek Reservoir,34.325118,-95.881543,10,7,10,9,TRUE,36,Ouachita Mountains
+410400080020-01,"Atoka Lake, Site 1",Atoka Lake,34.446236,-96.087172,12,6,12,12,TRUE,36,Ouachita Mountains
+410400080020-02,"Atoka Lake, Site 2",Atoka Lake,34.479039,-96.090781,11,5,11,11,TRUE,36,Ouachita Mountains
+410400080020-03,"Atoka Lake, Site 3",Atoka Lake,34.505228,-96.075431,11,5,11,11,TRUE,36,Ouachita Mountains
+410400080020-04,"Atoka Lake, Site 4",Atoka Lake,34.540172,-96.046244,11,5,11,11,TRUE,36,Ouachita Mountains
+410400080020-05,"Atoka Lake, Site 5",Atoka Lake,34.555869,-96.034128,11,5,11,11,TRUE,37,Arkansas Valley
+520500010020-03,"Eufaula Lake, Site 3",Eufaula Lake,35.382211,-95.629992,11,9,13,13,TRUE,29,Cross Timbers
+520500010020-04,"Eufaula Lake, Site 4",Eufaula Lake,35.300447,-95.553956,9,8,11,11,TRUE,37,Arkansas Valley
+520500010220-01,"Weleetka, Site 1",Weleetka,35.33544,-96.16399,2,2,2,2,FALSE,29,Cross Timbers
+520500010220-02,"Weleetka, Site 2",Weleetka,35.33556,-96.16782,2,2,2,2,FALSE,29,Cross Timbers
+520500010270-01,"Wetumka Lake, Site 1",Wetumka Lake,35.284675,-96.246731,6,7,9,9,TRUE,29,Cross Timbers
+520500010270-02,"Wetumka Lake, Site 2",Wetumka Lake,35.290236,-96.247958,5,6,8,8,TRUE,29,Cross Timbers
+520500010270-03,"Wetumka Lake, Site 3",Wetumka Lake,35.288953,-96.257572,5,6,8,8,TRUE,29,Cross Timbers
+520500020040-01,"Brooks Lake, Site 1",Brooks Lake,35.1803,-96.18241,1,1,1,1,FALSE,29,Cross Timbers
+520500020040-02,"Brooks Lake, Site 2",Brooks Lake,35.17828,-96.18269,1,1,1,1,FALSE,29,Cross Timbers
+520500020190-01,"Wewoka Lake, Site 1",Wewoka Lake,35.181158,-96.52485,10,9,11,11,TRUE,29,Cross Timbers
+520500020190-02,"Wewoka Lake, Site 2",Wewoka Lake,35.195953,-96.519103,9,8,11,11,TRUE,29,Cross Timbers
+520500020190-03,"Wewoka Lake, Site 3",Wewoka Lake,35.209897,-96.511414,8,7,10,10,TRUE,29,Cross Timbers
+520500020190-04,"Wewoka Lake, Site 4",Wewoka Lake,35.189978,-96.522382,4,3,4,4,TRUE,29,Cross Timbers
+520500020190-05,"Wewoka Lake, Site 5",Wewoka Lake,35.203637,-96.513495,4,3,4,4,TRUE,29,Cross Timbers
+520500020220-01,"Sportsman Lake, Site 1",Sportsman Lake,35.203481,-96.543331,7,4,8,8,TRUE,29,Cross Timbers
+520500020220-02,"Sportsman Lake, Site 2",Sportsman Lake,35.209692,-96.548297,7,4,9,7,TRUE,29,Cross Timbers
+520500020220-03,"Sportsman Lake, Site 3",Sportsman Lake,35.213453,-96.556689,7,4,9,8,TRUE,29,Cross Timbers
+520500020220-04,"Sportsman Lake, Site 4",Sportsman Lake,35.212464,-96.54885,4,1,3,3,FALSE,29,Cross Timbers
+520500020220-05,"Sportsman Lake, Site 5",Sportsman Lake,35.215058,-96.559731,4,1,3,3,FALSE,29,Cross Timbers
+520510000220-01,"Tecumseh Lake, Site 1",Tecumseh Lake,35.295764,-96.954878,4,3,8,8,TRUE,29,Cross Timbers
+520510000220-02,"Tecumseh Lake, Site 2",Tecumseh Lake,35.290553,-96.959397,5,3,8,8,TRUE,29,Cross Timbers
+520510000220-03,"Tecumseh Lake, Site 3",Tecumseh Lake,35.286489,-96.962497,5,3,8,8,TRUE,29,Cross Timbers
+520510000255-01,"Wes Watkins Reservoir, Site 1",Wes Watkins Reservoir,35.402592,-97.098186,10,8,14,14,TRUE,29,Cross Timbers
+520510000255-02,"Wes Watkins Reservoir, Site 2",Wes Watkins Reservoir,35.406014,-97.124164,9,8,13,13,TRUE,29,Cross Timbers
+520510000255-03,"Wes Watkins Reservoir, Site 3",Wes Watkins Reservoir,35.400494,-97.143061,9,9,13,13,TRUE,29,Cross Timbers
+520510000255-04,"Wes Watkins Reservoir, Site 4",Wes Watkins Reservoir,35.407766,-97.1279207,4,4,6,6,TRUE,29,Cross Timbers
+520510000255-05,"Wes Watkins Reservoir, Site 5",Wes Watkins Reservoir,35.396373,-97.146335,4,3,4,4,TRUE,29,Cross Timbers
+520510000280-01,"Shawnee Twin #1 Lake, Site 1",Shawnee Twin #1 Lake,35.347314,-97.064994,7,7,9,9,TRUE,29,Cross Timbers
+520510000280-02,"Shawnee Twin #1 Lake, Site 2",Shawnee Twin #1 Lake,35.337975,-97.075111,6,6,8,7,TRUE,29,Cross Timbers
+520510000280-03,"Shawnee Twin #1 Lake, Site 3",Shawnee Twin #1 Lake,35.327589,-97.073414,6,6,8,7,TRUE,29,Cross Timbers
+520510000280-04,"Shawnee Twin #1 Lake, Site 4",Shawnee Twin #1 Lake,35.336667,-97.092358,6,6,8,7,TRUE,29,Cross Timbers
+520510000280-05,"Shawnee Twin #1 Lake, Site 5",Shawnee Twin #1 Lake,35.323236,-97.078811,1,1,2,2,FALSE,29,Cross Timbers
+520510000300-01,"Shawnee Twin #2 Lake, Site 1",Shawnee Twin #2 Lake,35.356297,-97.068978,8,7,11,11,TRUE,29,Cross Timbers
+520510000300-02,"Shawnee Twin #2 Lake, Site 2",Shawnee Twin #2 Lake,35.357803,-97.083297,8,6,10,9,TRUE,29,Cross Timbers
+520510000300-03,"Shawnee Twin #2 Lake, Site 3",Shawnee Twin #2 Lake,35.359903,-97.100506,8,6,10,9,TRUE,29,Cross Timbers
+520510000300-04,"Shawnee Twin #2 Lake, Site 4",Shawnee Twin #2 Lake,35.362388,-97.089787,3,1,4,4,FALSE,29,Cross Timbers
+520510000300-05,"Shawnee Twin #2 Lake, Site 5",Shawnee Twin #2 Lake,35.356691,-97.076257,3,1,3,3,FALSE,29,Cross Timbers
+520520000260-01,"Lake Overholser, Site 1",Lake Overholser,35.487161,-97.668244,11,11,13,13,TRUE,27,Central Great Plains
+520520000260-02,"Lake Overholser, Site 2",Lake Overholser,35.499739,-97.676594,10,10,12,12,TRUE,27,Central Great Plains
+520520000260-03,"Lake Overholser, Site 3",Lake Overholser,35.508479,-97.670012,10,8,12,12,TRUE,27,Central Great Plains
+520520000260-04,"Lake Overholser, Site 4",Lake Overholser,35.492335,-97.675602,3,3,3,3,TRUE,27,Central Great Plains
+520520000260-05,"Lake Overholser, Site 5",Lake Overholser,35.506607,-97.677657,3,3,3,3,TRUE,27,Central Great Plains
+520530000080-01,"Lake El Reno, Site 1",Lake El Reno,35.527264,-97.986875,7,5,11,11,TRUE,27,Central Great Plains
+520530000080-02,"Lake El Reno, Site 2",Lake El Reno,35.523914,-97.989681,7,5,11,11,TRUE,27,Central Great Plains
+520530000080-03,"Lake El Reno, Site 3",Lake El Reno,35.519553,-97.996231,7,5,11,11,TRUE,27,Central Great Plains
+520600010100-01,"Lake Konawa, Site 1",Lake Konawa,34.961356,-96.704008,10,7,9,9,TRUE,29,Cross Timbers
+520600010100-02,"Lake Konawa, Site 2",Lake Konawa,34.957619,-96.726660999999993,10,7,10,10,TRUE,29,Cross Timbers
+520600010100-03,"Lake Konawa, Site 3",Lake Konawa,34.970539,-96.708031,10,7,10,10,TRUE,29,Cross Timbers
+520600010100-04,"Lake Konawa, Site 4",Lake Konawa,34.973794,-96.718394,5,2,5,5,FALSE,29,Cross Timbers
+520600010100-05,"Lake Konawa, Site 5",Lake Konawa,34.95363,-96.711896,4,1,4,4,FALSE,29,Cross Timbers
+520610030040-01,"Purcell Lake, Site 1",Purcell Lake,34.993214,-97.377867,3,2,4,4,FALSE,27,Central Great Plains
+520610030040-02,"Purcell Lake, Site 2",Purcell Lake,34.992742,-97.382836,4,2,4,4,FALSE,27,Central Great Plains
+520610030040-03,"Purcell Lake, Site 3",Purcell Lake,34.992681,-97.387603,4,2,4,4,FALSE,27,Central Great Plains
+520610030040-04,"Purcell Lake, Site 4",Purcell Lake,34.99147744,-97.37851279,1,0,0,0,FALSE,27,Central Great Plains
+520620010100-01,"American Horse Lake, Site 1",American Horse Lake,35.6287,-98.506811,5,2,7,7,FALSE,27,Central Great Plains
+520620010100-02,"American Horse Lake, Site 2",American Horse Lake,35.630394,-98.503875,5,2,7,7,FALSE,27,Central Great Plains
+520620010100-03,"American Horse Lake, Site 3",American Horse Lake,35.633011,-98.501278,5,2,7,7,FALSE,27,Central Great Plains
+520620050200-01,"Lake Vincent, Site 1",Lake Vincent,36.056672,-99.916445,5,3,8,8,TRUE,26,Southwestern Tablelands
+520620050200-02,"Lake Vincent, Site 2",Lake Vincent,36.058798,-99.923054,6,3,8,8,TRUE,26,Southwestern Tablelands
+520620050200-03,"Lake Vincent, Site 3",Lake Vincent,36.061864,-99.926626,6,3,8,8,TRUE,26,Southwestern Tablelands
+520700010020-01,"Eufaula Lake, Site 1",Eufaula Lake,35.4615,-95.60973,9,8,11,11,TRUE,40,Central Irregular Plains
+520700010020-02,"Eufaula Lake, Site 2",Eufaula Lake,35.427667,-95.600147,11,10,13,13,TRUE,29,Cross Timbers
+520700010180-01,"Lake Henryetta, Site 1",Lake Henryetta,35.417047,-95.922617,12,9,14,14,TRUE,29,Cross Timbers
+520700010180-02,"Lake Henryetta, Site 2",Lake Henryetta,35.412942,-95.927867,10,7,13,13,TRUE,29,Cross Timbers
+520700010180-03,"Lake Henryetta, Site 3",Lake Henryetta,35.398314,-95.934072,10,7,13,13,TRUE,29,Cross Timbers
+520700010180-04,"Lake Henryetta, Site 4",Lake Henryetta,35.407021,-95.932739,4,0,4,4,FALSE,29,Cross Timbers
+520700010180-05,"Lake Henryetta, Site 5",Lake Henryetta,35.393879,-95.934236,4,0,4,4,FALSE,29,Cross Timbers
+520700020040-01,"Okmulgee Lake, Site 1",Okmulgee Lake,35.62215,-96.062664,9,8,14,12,TRUE,29,Cross Timbers
+520700020040-02,"Okmulgee Lake, Site 2",Okmulgee Lake,35.612619,-96.074736,9,8,13,12,TRUE,29,Cross Timbers
+520700020040-03,"Okmulgee Lake, Site 3",Okmulgee Lake,35.5973,-96.081108,8,7,13,12,TRUE,29,Cross Timbers
+520700020040-04,"Okmulgee Lake, Site 4",Okmulgee Lake,35.623444,-96.073845,2,0,3,3,FALSE,29,Cross Timbers
+520700020040-05,"Okmulgee Lake, Site 5",Okmulgee Lake,35.606372,-96.079196,3,0,3,3,FALSE,29,Cross Timbers
+520700020060-01,"Dripping Springs Lake, Site 1",Dripping Springs Lake,35.573717,-96.106853,10,11,12,10,TRUE,29,Cross Timbers
+520700020060-02,"Dripping Springs Lake, Site 2",Dripping Springs Lake,35.559769,-96.111022,11,11,12,10,TRUE,29,Cross Timbers
+520700020060-03,"Dripping Springs Lake, Site 3",Dripping Springs Lake,35.554692,-96.125942,11,10,12,10,TRUE,29,Cross Timbers
+520700020060-04,"Dripping Springs Lake, Site 4",Dripping Springs Lake,35.569981,-96.1186448,6,4,8,8,TRUE,29,Cross Timbers
+520700020060-05,"Dripping Springs Lake, Site 5",Dripping Springs Lake,35.551505,-96.1180627,3,3,5,5,TRUE,29,Cross Timbers
+520700020290-01,"Okemah Lake, Site 1",Okemah Lake,35.533583,-96.316953,11,10,13,10,TRUE,29,Cross Timbers
+520700020290-02,"Okemah Lake, Site 2",Okemah Lake,35.525367,-96.320339,9,7,11,9,TRUE,29,Cross Timbers
+520700020290-03,"Okemah Lake, Site 3",Okemah Lake,35.52375,-96.332306,9,7,11,8,TRUE,29,Cross Timbers
+520700020290-04,"Okemah Lake, Site 4",Okemah Lake,35.508911,-96.323119,7,4,9,7,TRUE,29,Cross Timbers
+520700020290-05,"Okemah Lake, Site 5",Okemah Lake,35.516026,-96.324453,3,0,3,3,FALSE,29,Cross Timbers
+520700030240-01,"Stroud Lake, Site 1",Stroud Lake,35.79595,-96.603275,8,7,11,9,TRUE,29,Cross Timbers
+520700030240-02,"Stroud Lake, Site 2",Stroud Lake,35.807444,-96.603578,8,8,11,9,TRUE,29,Cross Timbers
+520700030240-03,"Stroud Lake, Site 3",Stroud Lake,35.814703,-96.620942,7,6,11,9,TRUE,29,Cross Timbers
+520700030240-04,"Stroud Lake, Site 4",Stroud Lake,35.812368,-96.602007,3,2,4,4,FALSE,29,Cross Timbers
+520700030240-05,"Stroud Lake, Site 5",Stroud Lake,35.813397,-96.610194,3,2,4,4,FALSE,29,Cross Timbers
+520700040220-01,"Prague City Lake, Site 1",Prague City Lake,35.531339,-96.722683,3,2,7,7,FALSE,29,Cross Timbers
+520700040220-02,"Prague City Lake, Site 2",Prague City Lake,35.524314,-96.721911,4,2,7,7,FALSE,29,Cross Timbers
+520700040220-03,"Prague City Lake, Site 3",Prague City Lake,35.518439,-96.717997,4,2,7,7,FALSE,29,Cross Timbers
+520700040370-01,"Meeker Lake, Site 1",Meeker Lake,35.497461,-96.936797,6,5,9,9,TRUE,29,Cross Timbers
+520700040370-02,"Meeker Lake, Site 2",Meeker Lake,35.491864,-96.943914,7,6,9,9,TRUE,29,Cross Timbers
+520700040370-03,"Meeker Lake, Site 3",Meeker Lake,35.487328,-96.945911,7,6,9,9,TRUE,29,Cross Timbers
+520700050060-01,"Chandler Lake, Site 1",Chandler Lake,35.733669,-96.908456,6,3,10,10,TRUE,29,Cross Timbers
+520700050060-02,"Chandler Lake, Site 2",Chandler Lake,35.741231,-96.907247,6,4,9,9,TRUE,29,Cross Timbers
+520700050060-03,"Chandler Lake, Site 3",Chandler Lake,35.745814,-96.906,6,4,9,9,TRUE,29,Cross Timbers
+520710020020-01,"Arcadia Lake, Site 1",Arcadia Lake,35.64894,-97.36424,15,11,18,17,TRUE,29,Cross Timbers
+520710020020-02,"Arcadia Lake, Site 2",Arcadia Lake,35.635114,-97.371411,14,10,17,17,TRUE,29,Cross Timbers
+520710020020-03,"Arcadia Lake, Site 3",Arcadia Lake,35.644892,-97.385269,14,10,17,17,TRUE,29,Cross Timbers
+520710020020-04,"Arcadia Lake, Site 4",Arcadia Lake,35.6277,-97.393867,14,9,17,17,TRUE,29,Cross Timbers
+520710020020-05,"Arcadia Lake, Site 5",Arcadia Lake,35.615944,-97.4059,14,9,17,17,TRUE,29,Cross Timbers
+520720040025-01,"Bellcow Lake, Site 1",Bellcow Lake,35.731678,-96.918081,11,7,12,12,TRUE,29,Cross Timbers
+520720040025-02,"Bellcow Lake, Site 2",Bellcow Lake,35.736224,-96.938037,10,6,10,10,TRUE,29,Cross Timbers
+520720040025-03,"Bellcow Lake, Site 3",Bellcow Lake,35.743204,-96.953356,10,5,10,10,TRUE,29,Cross Timbers
+520720040025-04,"Bellcow Lake, Site 4",Bellcow Lake,35.738781,-96.946124,4,0,3,3,FALSE,29,Cross Timbers
+520720040025-05,"Bellcow Lake, Site 5",Bellcow Lake,35.732905,-96.927927,4,0,3,3,FALSE,29,Cross Timbers
+520800010040-01,"Holdenville Lake, Site 1",Holdenville Lake,35.028506,-96.368464,10,10,12,11,TRUE,29,Cross Timbers
+520800010040-02,"Holdenville Lake, Site 2",Holdenville Lake,35.032658,-96.359089,8,8,10,9,TRUE,29,Cross Timbers
+520800010040-03,"Holdenville Lake, Site 3",Holdenville Lake,35.040467,-96.344928,8,8,10,9,TRUE,29,Cross Timbers
+520800010040-04,"Holdenville Lake, Site 4",Holdenville Lake,35.033538,-96.364093,4,2,4,4,FALSE,29,Cross Timbers
+520800010040-05,"Holdenville Lake, Site 5",Holdenville Lake,35.038785,-96.351544,4,2,4,4,FALSE,29,Cross Timbers
+520810000020-01,"Lake Thunderbird, Site 1",Lake Thunderbird,35.223333,-97.220833,23,23,24,24,TRUE,29,Cross Timbers
+520810000020-02,"Lake Thunderbird, Site 2",Lake Thunderbird,35.238889,-97.228889,23,23,17,16,TRUE,29,Cross Timbers
+520810000020-03,"Lake Thunderbird, Site 3",Lake Thunderbird,35.262222,-97.238889,23,23,13,13,TRUE,29,Cross Timbers
+520810000020-04,"Lake Thunderbird, Site 4",Lake Thunderbird,35.224444,-97.250833,23,23,17,15,TRUE,29,Cross Timbers
+520810000020-05,"Lake Thunderbird, Site 5",Lake Thunderbird,35.220278,-97.290556,23,23,13,12,TRUE,29,Cross Timbers
+520810000020-06,"Lake Thunderbird, Site 6",Lake Thunderbird,35.231667,-97.305556,23,23,22,22,TRUE,29,Cross Timbers
+520810000020-07,"Lake Thunderbird, Site 7",Lake Thunderbird,35.203056,-97.258056,14,14,9,8,TRUE,29,Cross Timbers
+520810000020-08,"Lake Thunderbird, Site 8",Lake Thunderbird,35.285692,-97.244119,15,15,15,15,TRUE,29,Cross Timbers
+520810000020-11,"Lake Thunderbird, Site 11",Lake Thunderbird,35.212375,-97.302454,14,14,14,14,TRUE,29,Cross Timbers
+520810000020-12,"Lake Thunderbird, Site 12",Lake Thunderbird,35.225431,-97.224079,2,7,2,2,FALSE,29,Cross Timbers
+520810000020-20,"Lake Thunderbird, Site 20",Lake Thunderbird,35.224858,-97.219836,1,1,0,0,FALSE,29,Cross Timbers
+520810000130-01,"Lake Stanley Draper, Site 1",Lake Stanley Draper,35.327661,-97.351253,8,7,11,10,TRUE,29,Cross Timbers
+520810000130-02,"Lake Stanley Draper, Site 2",Lake Stanley Draper,35.341964,-97.351633,7,6,9,8,TRUE,29,Cross Timbers
+520810000130-03,"Lake Stanley Draper, Site 3",Lake Stanley Draper,35.358208,-97.360614,7,6,10,10,TRUE,29,Cross Timbers
+520810000130-04,"Lake Stanley Draper, Site 4",Lake Stanley Draper,35.372653,-97.372258,5,4,8,8,TRUE,29,Cross Timbers
+520810000130-05,"Lake Stanley Draper, Site 5",Lake Stanley Draper,35.364197,-97.357589,2,1,5,5,FALSE,29,Cross Timbers
+620900010020-06,"Keystone Lake, Site 6",Keystone Lake,36.164683,-96.293386,13,12,15,15,TRUE,29,Cross Timbers
+620900010020-07,"Keystone Lake, Site 7",Keystone Lake,36.114442,-96.337119,13,12,15,15,TRUE,29,Cross Timbers
+620900010020-08,"Keystone Lake, Site 8",Keystone Lake,36.139686,-96.328547,14,13,16,16,TRUE,29,Cross Timbers
+620900010020-09,"Keystone Lake, Site 9",Keystone Lake,36.166564,-96.312614,13,12,15,15,TRUE,29,Cross Timbers
+620900010090-10,"Keystone Lake, Site 10",Keystone Lake,36.192656,-96.316681,14,13,15,15,TRUE,29,Cross Timbers
+620900010090-11,"Keystone Lake, Site 11",Keystone Lake,36.193875,-96.391578,13,12,14,15,TRUE,29,Cross Timbers
+620900010090-12,"Keystone Lake, Site 12",Keystone Lake,36.157731,-96.393536,9,8,12,12,TRUE,29,Cross Timbers
+620900020120-01,"Cushing  Municipal Lake, Site 1",Cushing  Municipal Lake,36.011389,-96.875031,8,7,10,10,TRUE,27,Central Great Plains
+620900020120-02,"Cushing  Municipal Lake, Site 2",Cushing  Municipal Lake,35.997806,-96.877706,8,7,10,10,TRUE,27,Central Great Plains
+620900020120-03,"Cushing  Municipal Lake, Site 3",Cushing  Municipal Lake,35.991225,-96.871831,8,7,10,10,TRUE,27,Central Great Plains
+620900020120-04,"Cushing  Municipal Lake, Site 4",Cushing  Municipal Lake,35.992646,-96.877307,4,1,3,3,FALSE,27,Central Great Plains
+620900020120-05,"Cushing  Municipal Lake, Site 5",Cushing  Municipal Lake,36.005388,-96.879964,4,1,3,3,FALSE,27,Central Great Plains
+620900030180-01,"Langston Lake, Site 1",Langston Lake,35.925122,-97.278531,7,6,9,8,TRUE,27,Central Great Plains
+620900030180-02,"Langston Lake, Site 2",Langston Lake,35.918419,-97.275506,6,4,8,8,TRUE,27,Central Great Plains
+620900030180-03,"Langston Lake, Site 3",Langston Lake,35.910128,-97.275894,7,4,8,8,TRUE,27,Central Great Plains
+620900030180-04,"Langston Lake, Site 4",Langston Lake,35.922085,-97.276589,4,2,4,4,FALSE,27,Central Great Plains
+620900030180-05,"Langston Lake, Site 5",Langston Lake,35.914373,-97.274764,4,2,4,4,FALSE,27,Central Great Plains
+620900040190-01,"Boomer Lake, Site 1",Boomer Lake,36.144222,-97.065161,7,7,9,9,TRUE,27,Central Great Plains
+620900040190-02,"Boomer Lake, Site 2",Boomer Lake,36.151317,-97.063589,8,7,10,10,TRUE,27,Central Great Plains
+620900040190-03,"Boomer Lake, Site 3",Boomer Lake,36.158714,-97.061914,8,7,10,10,TRUE,27,Central Great Plains
+620900040190-04,"Boomer Lake, Site 4",Boomer Lake,36.147847,-97.063683,4,1,4,4,FALSE,27,Central Great Plains
+620900040190-05,"Boomer Lake, Site 5",Boomer Lake,36.155443,-97.062612,4,1,4,4,FALSE,27,Central Great Plains
+620900040240-01,"Lake McMurtry, Site 1",Lake McMurtry,36.164644,-97.180925,12,11,16,15,TRUE,29,Cross Timbers
+620900040240-02,"Lake McMurtry, Site 2",Lake McMurtry,36.183236,-97.181558,12,12,16,16,TRUE,29,Cross Timbers
+620900040240-03,"Lake McMurtry, Site 3",Lake McMurtry,36.192053,-97.192306,12,12,16,15,TRUE,29,Cross Timbers
+620900040240-04,"Lake McMurtry, Site 4",Lake McMurtry,36.170249,-97.1836754,4,3,6,6,TRUE,29,Cross Timbers
+620900040240-05,"Lake McMurtry, Site 5",Lake McMurtry,36.196226,-97.199847,4,3,6,6,TRUE,29,Cross Timbers
+620900040280-01,"Lake Carl Blackwell, Site 1",Lake Carl Blackwell,36.134231,-97.194942,9,9,13,13,TRUE,29,Cross Timbers
+620900040280-02,"Lake Carl Blackwell, Site 2",Lake Carl Blackwell,36.135719,-97.231956,10,9,13,13,TRUE,27,Central Great Plains
+620900040280-03,"Lake Carl Blackwell, Site 3",Lake Carl Blackwell,36.147764,-97.212683,10,9,13,13,TRUE,27,Central Great Plains
+620900040280-04,"Lake Carl Blackwell, Site 4",Lake Carl Blackwell,36.141481,-97.263028,10,9,13,13,TRUE,27,Central Great Plains
+620900040280-05,"Lake Carl Blackwell, Site 5",Lake Carl Blackwell,36.133741,-97.212473,4,3,6,6,TRUE,27,Central Great Plains
+620910040060-01,"Guthrie Lake, Site 1",Guthrie Lake,35.818886,-97.43885,6,7,9,9,TRUE,27,Central Great Plains
+620910040060-02,"Guthrie Lake, Site 2",Guthrie Lake,35.813558,-97.4379,5,5,8,8,TRUE,29,Cross Timbers
+620910040060-03,"Guthrie Lake, Site 3",Guthrie Lake,35.808425,-97.434203,5,5,8,8,TRUE,29,Cross Timbers
+620910040060-04,"Guthrie Lake, Site 4",Guthrie Lake,35.814625,-97.44171,3,3,3,3,TRUE,29,Cross Timbers
+620910040060-05,"Guthrie Lake, Site 5",Guthrie Lake,35.816427,-97.43782,3,3,3,3,TRUE,29,Cross Timbers
+620910040080-01,"Liberty Lake, Site 1",Liberty Lake,35.804328,-97.4667,6,6,9,9,TRUE,27,Central Great Plains
+620910040080-02,"Liberty Lake, Site 2",Liberty Lake,35.798689,-97.464244,4,4,7,7,TRUE,27,Central Great Plains
+620910040080-03,"Liberty Lake, Site 3",Liberty Lake,35.79005,-97.460533,4,5,7,7,TRUE,29,Cross Timbers
+620910040200-01,"Hefner Lake, Site 1",Hefner Lake,35.581019,-97.597431,12,10,14,14,TRUE,27,Central Great Plains
+620910040200-02,"Hefner Lake, Site 2",Hefner Lake,35.563242,-97.604094,11,9,13,13,TRUE,27,Central Great Plains
+620910040200-03,"Hefner Lake, Site 3",Hefner Lake,35.562386,-97.582694,11,9,13,13,TRUE,27,Central Great Plains
+620910040200-04,"Hefner Lake, Site 4",Hefner Lake,35.555279,-97.592902,3,0,3,3,FALSE,27,Central Great Plains
+620910040200-05,"Hefner Lake, Site 5",Hefner Lake,35.575421,-97.589619,3,0,3,3,FALSE,27,Central Great Plains
+620910050070-01,"Elmer Lake, Site 1",Elmer Lake,35.88008,-97.98804,1,1,1,1,FALSE,27,Central Great Plains
+620910050070-02,"Elmer Lake, Site 2",Elmer Lake,35.88131,-97.99046,1,1,1,1,FALSE,27,Central Great Plains
+620910050070-03,"Elmer Lake, Site 3",Elmer Lake,35.88439,-97.98997,1,1,1,1,FALSE,27,Central Great Plains
+621010010020-01,"Great Salt Plains Lake, Site 1",Great Salt Plains Lake,36.743033,-98.156006,9,7,11,11,TRUE,27,Central Great Plains
+621010010020-02,"Great Salt Plains Lake, Site 2",Great Salt Plains Lake,36.730661,-98.173553,9,7,10,10,TRUE,27,Central Great Plains
+621010010020-03,"Great Salt Plains Lake, Site 3",Great Salt Plains Lake,36.734464,-98.194811,5,3,5,5,TRUE,27,Central Great Plains
+621010010020-04,"Great Salt Plains Lake, Site 4",Great Salt Plains Lake,36.740915,-98.175415,4,1,3,3,FALSE,27,Central Great Plains
+621010010020-05,"Great Salt Plains Lake, Site 5",Great Salt Plains Lake,36.752436,-98.174022,4,1,3,3,FALSE,27,Central Great Plains
+621200010020-01,"Keystone Lake, Site 1",Keystone Lake,36.147261,-96.257292,13,13,15,15,TRUE,29,Cross Timbers
+621200010020-02,"Keystone Lake, Site 2",Keystone Lake,36.190156,-96.253689,13,13,15,15,TRUE,29,Cross Timbers
+621200010050-03,"Keystone Lake, Site 3",Keystone Lake,36.232283,-96.300078,14,14,15,15,TRUE,29,Cross Timbers
+621200010050-04,"Keystone Lake, Site 4",Keystone Lake,36.237714,-96.355064,13,13,15,15,TRUE,29,Cross Timbers
+621200010050-05,"Keystone Lake, Site 5",Keystone Lake,36.28605,-96.431553,13,13,15,15,TRUE,29,Cross Timbers
+621200010270-01,"Cleveland City Lake, Site 1",Cleveland City Lake,36.282666999999996,-96.576197,5,4,7,7,TRUE,29,Cross Timbers
+621200010270-02,"Cleveland City Lake, Site 2",Cleveland City Lake,36.282086,-96.581317,4,3,6,6,TRUE,27,Central Great Plains
+621200010270-03,"Cleveland City Lake, Site 3",Cleveland City Lake,36.281367,-96.586581,4,3,6,6,TRUE,27,Central Great Plains
+621200020130-01,"Sooner Reservoir, Site 1",Sooner Reservoir,36.457703,-96.996131,9,7,12,10,TRUE,27,Central Great Plains
+621200020130-02,"Sooner Reservoir, Site 2",Sooner Reservoir,36.431439,-97.031433,9,7,12,10,TRUE,27,Central Great Plains
+621200020130-03,"Sooner Reservoir, Site 3",Sooner Reservoir,36.417306,-97.057256,9,7,12,10,TRUE,27,Central Great Plains
+621200020130-04,"Sooner Reservoir, Site 4",Sooner Reservoir,36.448377,-97.018711,3,1,3,3,FALSE,27,Central Great Plains
+621200020130-05,"Sooner Reservoir, Site 5",Sooner Reservoir,36.418189,-97.031634,3,1,3,3,FALSE,27,Central Great Plains
+621200020210-01,"Lake Ponca, Site 1",Lake Ponca,36.721492,-97.025436,10,9,12,12,TRUE,27,Central Great Plains
+621200020210-02,"Lake Ponca, Site 2",Lake Ponca,36.736133,-97.034278,10,8,11,11,TRUE,27,Central Great Plains
+621200020210-03,"Lake Ponca, Site 3",Lake Ponca,36.724317,-97.009569,10,8,11,11,TRUE,27,Central Great Plains
+621200020210-04,"Lake Ponca, Site 4",Lake Ponca,36.729295,-97.029381,3,1,3,3,FALSE,27,Central Great Plains
+621200020210-05,"Lake Ponca, Site 5",Lake Ponca,36.718849,-97.016691,3,1,3,3,FALSE,27,Central Great Plains
+621200030060-01,"Lone Chimney Lake, Site 1",Lone Chimney Lake,36.255375,-96.825731,7,7,9,9,TRUE,27,Central Great Plains
+621200030060-02,"Lone Chimney Lake, Site 2",Lone Chimney Lake,36.249817,-96.832953,5,6,8,8,TRUE,27,Central Great Plains
+621200030060-03,"Lone Chimney Lake, Site 3",Lone Chimney Lake,36.242061,-96.832764,6,6,8,8,TRUE,27,Central Great Plains
+621200030060-04,"Lone Chimney Lake, Site 4",Lone Chimney Lake,36.239335,-96.844809,2,2,2,2,FALSE,27,Central Great Plains
+621200030060-05,"Lone Chimney Lake, Site 5",Lone Chimney Lake,36.237002,-96.842865,2,2,2,2,FALSE,27,Central Great Plains
+621200030100-01,"Pawnee Lake, Site 1",Pawnee Lake,36.357633,-96.806492,4,4,6,6,TRUE,27,Central Great Plains
+621200030100-02,"Pawnee Lake, Site 2",Pawnee Lake,36.364539,-96.804503,4,5,6,6,TRUE,27,Central Great Plains
+621200030100-03,"Pawnee Lake, Site 3",Pawnee Lake,36.370825,-96.804042,3,5,6,6,TRUE,27,Central Great Plains
+621200030100-04,"Pawnee Lake, Site 4",Pawnee Lake,36.3662,-96.809473,3,2,3,3,FALSE,27,Central Great Plains
+621200030100-05,"Pawnee Lake, Site 5",Pawnee Lake,36.37324,-96.800534,3,2,3,3,FALSE,27,Central Great Plains
+621200030350-01,"Perry Lake, Site 1",Perry Lake,36.252986,-97.337378,7,5,10,10,TRUE,27,Central Great Plains
+621200030350-02,"Perry Lake, Site 2",Perry Lake,36.242433,-97.340869,6,4,9,9,TRUE,27,Central Great Plains
+621200030350-03,"Perry Lake, Site 3",Perry Lake,36.238267,-97.349592,6,4,9,9,TRUE,27,Central Great Plains
+621200030350-04,"Perry Lake, Site 4",Perry Lake,36.257628,-97.342869,3,1,3,3,FALSE,27,Central Great Plains
+621200030350-05,"Perry Lake, Site 5",Perry Lake,36.246797,-97.339773,3,1,3,3,FALSE,27,Central Great Plains
+621200040040-01,"Fairfax Lake, Site 1",Fairfax Lake,36.606983,-96.727828,7,7,11,11,TRUE,28,Flint Hills
+621200040040-02,"Fairfax Lake, Site 2",Fairfax Lake,36.611714,-96.734278,6,6,10,10,TRUE,28,Flint Hills
+621200040040-03,"Fairfax Lake, Site 3",Fairfax Lake,36.615614,-96.735919,5,5,9,9,TRUE,28,Flint Hills
+621210000020-01,"Kaw Lake, Site 1",Kaw Lake,36.701175,-96.924208,11,8,13,13,TRUE,27,Central Great Plains
+621210000020-02,"Kaw Lake, Site 2",Kaw Lake,36.746214,-96.883097,10,7,12,12,TRUE,28,Flint Hills
+621210000040-03,"Kaw Lake, Site 3",Kaw Lake,36.767275,-96.826939,11,8,13,13,TRUE,28,Flint Hills
+621210000040-04,"Kaw Lake, Site 4",Kaw Lake,36.799686,-96.829128,10,6,12,12,TRUE,28,Flint Hills
+621210000040-05,"Kaw Lake, Site 5",Kaw Lake,36.790380999999996,-96.907986,10,6,12,12,TRUE,28,Flint Hills
+720500010020-01,"Canton Lake, Site 1",Canton Lake,36.093372,-98.588339,13,14,15,14,TRUE,27,Central Great Plains
+720500010020-02,"Canton Lake, Site 2",Canton Lake,36.125722,-98.601389,14,14,14,14,TRUE,27,Central Great Plains
+720500010020-03,"Canton Lake, Site 3",Canton Lake,36.14255,-98.633858,14,14,14,14,TRUE,27,Central Great Plains
+720500010020-04,"Canton Lake, Site 4",Canton Lake,36.142606,-98.654901,5,5,5,5,TRUE,27,Central Great Plains
+720500010020-05,"Canton Lake, Site 5",Canton Lake,36.095482,-98.58665,5,4,4,4,TRUE,27,Central Great Plains
+720500030020-01,"Fort Supply Lake, Site 1",Fort Supply Lake,36.548517,-99.565136,17,17,16,16,TRUE,27,Central Great Plains
+720500030020-02,"Fort Supply Lake, Site 2",Fort Supply Lake,36.529067,-99.570783,17,17,17,17,TRUE,27,Central Great Plains
+720500030020-03,"Fort Supply Lake, Site 3",Fort Supply Lake,36.516214,-99.571344,17,16,17,17,TRUE,27,Central Great Plains
+720500030020-04,"Fort Supply Lake, Site 4",Fort Supply Lake,36.539772,-99.568644,5,3,4,4,TRUE,27,Central Great Plains
+720500030020-05,"Fort Supply Lake, Site 5",Fort Supply Lake,36.522462,-99.577559,5,3,4,4,TRUE,27,Central Great Plains
+720900000240-01,"Lake Etling, Site 1",Lake Etling,36.849558,-102.868567,5,4,6,6,TRUE,26,Southwestern Tablelands
+720900000240-02,"Lake Etling, Site 2",Lake Etling,36.848783,-102.874417,5,4,6,6,TRUE,26,Southwestern Tablelands
+720900000240-03,"Lake Etling, Site 3",Lake Etling,36.848056,-102.880594,5,4,6,6,TRUE,26,Southwestern Tablelands

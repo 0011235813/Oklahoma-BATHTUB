@@ -425,32 +425,34 @@ summary.okBATHTUB <- function(object, ...) {
 #' R^2 >= 0.25); a statewide pooled regression is used otherwise.
 #'
 #' @section Calibration data:
-#' Calibration used 2000-2024 growing-season (May-October) surface grab
+#' Calibration used 1998-2023 growing-season (May-October) surface grab
 #' samples from publicly available state lake monitoring data, aggregated
 #' to lake-station-year means requiring at least 3 samples per parameter,
 #' then filtered to records with valid TP, chlorophyll-a, and Secchi
 #' values (joint filter). The same filtered dataset feeds both the
 #' Chl-a-from-TP and Secchi-from-Chl-a regressions, so per-ecoregion
 #' n values are identical across the two fits. The statewide pooled
-#' total (n=250 observations from 82 lakes) is larger than the sum of
+#' total (n=186 observations from 48 lakes) is larger than the sum of
 #' the per-ecoregion fits because the pooled fit includes records from
 #' ecoregions where the per-ecoregion fit did not meet the sample size
-#' threshold (e.g. Ouachita Mountains, Central Great Plains). See
+#' threshold (e.g. Ouachita Mountains). See
 #' `data-raw/CALIBRATION_README.md` and
-#' `data-raw/ok_calibration_report.xlsx` in the package source for full
-#' provenance.
+#' `data-raw/ok_calibration_coefficients_v0111.csv` in the package source
+#' for full provenance.
 #'
 #' @section Ecoregions with ecoregion-specific fits:
 #' \itemize{
 #'   \item Cross Timbers (Chl-a and Secchi)
-#'   \item Central Oklahoma/Texas Plains (Chl-a and Secchi)
-#'   \item Ozark Highlands (Chl-a only; Secchi fit fell below
-#'     R^2 = 0.25 threshold and uses statewide pooled)
+#'   \item Central Great Plains (Chl-a and Secchi)
 #' }
-#' All other ecoregions use the statewide pooled coefficients.
-#' Arkansas Valley Chl-a was rejected at R^2 = 0.120 due to inorganic
-#' turbidity decoupling the TP-Chl-a relationship; see the calibration
-#' README for context.
+#' All other ecoregions use the Oklahoma statewide pooled coefficients.
+#' As of v0.1.11, ecoregions follow the standard EPA Level III
+#' (`US_L3CODE` / `US_L3NAME`) vocabulary, assigned by spatial join against
+#' the bundled ecoregion polygons rather than the bespoke scheme used through
+#' v0.1.10. Only Cross Timbers and Central Great Plains met the minimum
+#' thresholds (>= 5 complete-data lakes, >= 15 observations, R^2 >= 0.25);
+#' all others fall back to the statewide pooled fit. See
+#' `data-raw/CALIBRATION_README.md` for full context.
 #'
 #' @param ecoregion Character. EPA Level III ecoregion name. If `NULL`,
 #'   returns the statewide pooled coefficients.
@@ -463,56 +465,48 @@ summary.okBATHTUB <- function(object, ...) {
   # Ecoregion-specific Chl-a coefficients
   # log10(chla) = chla_intercept + chla_slope * log10(tp_inlake)
   #
-  # Source of truth: data-raw/ok_calibration_report.xlsx (Final_Coefficients).
-  # These values are produced by data-raw/ok_calibration.R from publicly
-  # available state lake monitoring data (2000-2024).
+  # Source of truth: data-raw/ok_calibration_coefficients_v0111.csv, produced
+  # by data-raw/ok_recalibration.R from publicly available state lake
+  # monitoring data (OWRB AWQMS lake export, growing season, 1998-2023).
+  # Ecoregions assigned by spatial join (data-raw/ok_ecoregion_assignment.R).
   # ---------------------------------------------------------------------
   chla_eco <- list(
     "Cross Timbers" = list(
-      intercept = 0.2823, slope = 0.6171,
-      source = "oklahoma_ecoregion_crosstimbers", r_squared = 0.391,
-      n_obs_in_fit = 169, n_lakes_in_fit = 36
+      intercept = 0.2462, slope = 0.6436,
+      source = "oklahoma_ecoregion_crosstimbers", r_squared = 0.383,
+      n_obs_in_fit = 136, n_lakes_in_fit = 20
     ),
-    "Central Oklahoma/Texas Plains" = list(
-      intercept = 0.0485, slope = 0.7462,
-      source = "oklahoma_ecoregion_centralplains", r_squared = 0.614,
-      n_obs_in_fit = 24, n_lakes_in_fit = 10
-    ),
-    "Ozark Highlands" = list(
-      intercept = -0.1684, slope = 0.8021,
-      source = "oklahoma_ecoregion_ozark", r_squared = 0.609,
-      n_obs_in_fit = 20, n_lakes_in_fit = 14
+    "Central Great Plains" = list(
+      intercept = -0.3032, slope = 0.9597,
+      source = "oklahoma_ecoregion_centralgreatplains", r_squared = 0.682,
+      n_obs_in_fit = 26, n_lakes_in_fit = 13
     )
   )
 
   # ---------------------------------------------------------------------
   # Ecoregion-specific Secchi coefficients
   # log10(secchi) = secchi_intercept + secchi_slope * log10(chla)
-  #
-  # Note: Ozark Highlands Secchi fit was R^2 = 0.228, below the
-  # 0.25 acceptance threshold, so it is NOT included here and falls
-  # back to the statewide pooled coefficients by code path.
   # ---------------------------------------------------------------------
   secchi_eco <- list(
     "Cross Timbers" = list(
-      intercept = 0.4334, slope = -0.5235,
-      source = "oklahoma_ecoregion_crosstimbers", r_squared = 0.359,
-      n_obs_in_fit = 169, n_lakes_in_fit = 36
+      intercept = 0.4612, slope = -0.5649,
+      source = "oklahoma_ecoregion_crosstimbers", r_squared = 0.324,
+      n_obs_in_fit = 136, n_lakes_in_fit = 20
     ),
-    "Central Oklahoma/Texas Plains" = list(
-      intercept = 0.6489, slope = -0.5743,
-      source = "oklahoma_ecoregion_centralplains", r_squared = 0.394,
-      n_obs_in_fit = 24, n_lakes_in_fit = 10
+    "Central Great Plains" = list(
+      intercept = 0.6147, slope = -0.5532,
+      source = "oklahoma_ecoregion_centralgreatplains", r_squared = 0.566,
+      n_obs_in_fit = 26, n_lakes_in_fit = 13
     )
   )
 
   # Statewide pooled fallback
-  chla_pooled <- list(intercept = 0.1505, slope = 0.6715,
-                      source = "oklahoma_statewide", r_squared = 0.442,
-                      n_obs_in_fit = 250, n_lakes_in_fit = 82)
-  secchi_pooled <- list(intercept = 0.4730, slope = -0.5330,
-                        source = "oklahoma_statewide", r_squared = 0.364,
-                        n_obs_in_fit = 250, n_lakes_in_fit = 82)
+  chla_pooled <- list(intercept = 0.2987, slope = 0.5929,
+                      source = "oklahoma_pooled", r_squared = 0.295,
+                      n_obs_in_fit = 186, n_lakes_in_fit = 48)
+  secchi_pooled <- list(intercept = 0.3908, slope = -0.4917,
+                        source = "oklahoma_pooled", r_squared = 0.274,
+                        n_obs_in_fit = 186, n_lakes_in_fit = 48)
 
   # Resolve ecoregion-specific or fall back
   eco_norm <- if (!is.null(ecoregion) && !is.na(ecoregion)) ecoregion else NULL

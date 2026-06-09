@@ -74,7 +74,7 @@ test_that("ok_inlake() Oklahoma Cross Timbers Chl-a is correct", {
   result  <- .base_ret(coefficients = "oklahoma",
                         ecoregion    = "Cross Timbers") |> ok_inlake()
   tp_lake <- result$data$tp_inlake_ugl
-  expected <- 10^(0.2823 + 0.6171 * log10(tp_lake))
+  expected <- 10^(0.2462 + 0.6436 * log10(tp_lake))
   expect_equal(result$data$chla_ugl, expected, tolerance = 1e-6)
   expect_equal(result$data$chla_coeff_source, "oklahoma_ecoregion_crosstimbers")
 })
@@ -83,9 +83,9 @@ test_that("ok_inlake() Oklahoma statewide Chl-a applied for unknown ecoregion", 
   expect_message(
     result <- .base_ret(coefficients = "oklahoma",
                         ecoregion    = "Nonexistent Ecoregion") |> ok_inlake(),
-    "statewide"
+    "pooled"
   )
-  expect_equal(result$data$chla_coeff_source, "oklahoma_statewide")
+  expect_equal(result$data$chla_coeff_source, "oklahoma_pooled")
 })
 
 test_that("ok_inlake() predict_chla = FALSE suppresses Chl-a and Secchi", {
