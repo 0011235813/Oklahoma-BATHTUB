@@ -1,2 +1,5 @@
 # R package build artifacts
 *.tar.gz
+
+# Editor / tooling metadata
+.claude/
