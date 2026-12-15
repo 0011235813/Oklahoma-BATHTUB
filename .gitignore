@@ -1,5 +1,9 @@
 # R package build artifacts
 *.tar.gz
 
+# R session files
+.RData
+.Rhistory
+
 # Editor / tooling metadata
 .claude/
