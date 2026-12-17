@@ -1,0 +1,11 @@
+citHeader("To cite okBATHTUB in publications, please use:")
+
+bibentry(
+  bibtype = "Manual",
+  title   = "okBATHTUB: Empirical Reservoir Eutrophication Modelling with Oklahoma Calibration",
+  author  = person("Jordon", "Henderson",
+                   comment = c(ORCID = "0009-0009-1546-9673")),
+  year    = "2026",
+  note    = paste("R package version", meta$Version),
+  url     = "https://CRAN.R-project.org/package=okBATHTUB"
+)

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use okBATHTUB, please cite it as below."
+type: software
+title: "okBATHTUB: Empirical Reservoir Eutrophication Modelling with Oklahoma Calibration"
+version: 0.1.11
+date-released: "2026-06-24"
+authors:
+  - family-names: Henderson
+    given-names: Jordon
+    orcid: "https://orcid.org/0009-0009-1546-9673"
+repository-code: "https://github.com/0011235813/Oklahoma-BATHTUB"
+url: "https://0011235813.github.io/Oklahoma-BATHTUB/"
+license: MIT
+keywords:
+  - reservoir
+  - eutrophication
+  - water-quality
+  - BATHTUB
+  - trophic-state
+  - R
