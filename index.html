@@ -57,7 +57,7 @@
 <div class="page-header"><h1 id="okbathtub">okBATHTUB<a class="anchor" aria-label="anchor" href="#okbathtub"></a>
 </h1></div>
 <!-- badges: start -->
-<!-- badges: end -->
+
 <p>Empirical reservoir eutrophication modelling in R.</p>
 <p><code>okBATHTUB</code> implements steady-state water quality predictions for reservoirs using the <strong>Walker BATHTUB Model 1</strong> (second-order available-phosphorus sedimentation) as the default retention model, with the simpler Vollenweider (1976) / Larsen-Mercier (1976) form available as an alternative. The package predicts in-lake total phosphorus, total nitrogen, chlorophyll-a, and Secchi depth from tributary nutrient and hydraulic loading inputs, and computes Carlson (1977) Trophic State Indices.</p>
 <p>Optional Oklahoma-specific chlorophyll-a and Secchi regression coefficients are bundled, calibrated from publicly available state lake monitoring data, but the package is fully usable for reservoirs anywhere.</p>
@@ -256,6 +256,16 @@
 </ul>
 </div>
 <div class="section level2">
+<h2 id="support">Support<a class="anchor" aria-label="anchor" href="#support"></a>
+</h2>
+<p>okBATHTUB is maintained by one person, and support is best effort. For bug reports and usage questions, open an issue at <a href="https://github.com/0011235813/Oklahoma-BATHTUB/issues" class="external-link uri">https://github.com/0011235813/Oklahoma-BATHTUB/issues</a>. Please check the vignettes and the documentation site at <a href="https://0011235813.github.io/Oklahoma-BATHTUB/" class="uri">https://0011235813.github.io/Oklahoma-BATHTUB/</a> first.</p>
+</div>
+<div class="section level2">
+<h2 id="contributing-and-governance">Contributing and governance<a class="anchor" aria-label="anchor" href="#contributing-and-governance"></a>
+</h2>
+<p>Contributions are welcome. See <a href="https://github.com/0011235813/Oklahoma-BATHTUB/blob/main/CONTRIBUTING.md" class="external-link">CONTRIBUTING</a> for how to report bugs, propose changes, and contribute calibration data, and the <a href="https://github.com/0011235813/Oklahoma-BATHTUB/blob/main/CODE_OF_CONDUCT.md" class="external-link">Code of Conduct</a> for expected conduct. The maintainer makes final decisions on model structure, calibration, and releases. Releases to CRAN follow CRAN’s submission guidelines, so a merged change may not reach CRAN immediately.</p>
+</div>
+<div class="section level2">
 <h2 id="license">License<a class="anchor" aria-label="anchor" href="#license"></a>
 </h2>
 <p>MIT © 2026 Jordon Henderson.</p>
@@ -293,7 +303,14 @@
 </ul>
 </div>
 
-
+<div class="dev-status">
+<h2 data-toc-skip>Dev status</h2>
+<ul class="list-unstyled">
+<li><a href="https://CRAN.R-project.org/package=okBATHTUB" class="external-link"><img src="https://www.r-pkg.org/badges/version/okBATHTUB" alt="CRAN status"></a></li>
+<li><a href="https://github.com/0011235813/Oklahoma-BATHTUB/actions/workflows/R-CMD-check.yaml" class="external-link"><img src="https://github.com/0011235813/Oklahoma-BATHTUB/actions/workflows/R-CMD-check.yaml/badge.svg" alt="R-CMD-check"></a></li>
+<li><a href="https://github.com/0011235813/Oklahoma-BATHTUB/actions/workflows/pkgdown.yaml" class="external-link"><img src="https://github.com/0011235813/Oklahoma-BATHTUB/actions/workflows/pkgdown.yaml/badge.svg" alt="pkgdown"></a></li>
+</ul>
+</div>
 
   </aside>
 </div>

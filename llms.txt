@@ -134,6 +134,26 @@ monitoring data.
   Assessment and Prediction: User Manual*. Instruction Report W-96-2,
   U.S. Army Engineer Waterways Experiment Station.
 
+## Support
+
+okBATHTUB is maintained by one person, and support is best effort. For
+bug reports and usage questions, open an issue at
+<https://github.com/0011235813/Oklahoma-BATHTUB/issues>. Please check
+the vignettes and the documentation site at
+<https://0011235813.github.io/Oklahoma-BATHTUB/> first.
+
+## Contributing and governance
+
+Contributions are welcome. See
+[CONTRIBUTING](https://github.com/0011235813/Oklahoma-BATHTUB/blob/main/CONTRIBUTING.md)
+for how to report bugs, propose changes, and contribute calibration
+data, and the [Code of
+Conduct](https://github.com/0011235813/Oklahoma-BATHTUB/blob/main/CODE_OF_CONDUCT.md)
+for expected conduct. The maintainer makes final decisions on model
+structure, calibration, and releases. Releases to CRAN follow CRAN’s
+submission guidelines, so a merged change may not reach CRAN
+immediately.
+
 ## License
 
 MIT © 2026 Jordon Henderson.
